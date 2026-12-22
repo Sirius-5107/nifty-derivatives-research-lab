@@ -1,0 +1,215 @@
+{
+  "note": "Acquisition manifest for local audit only. Source access does not grant redistribution; no raw data committed. Hashes pin the retrieved bytes.",
+  "files": [
+    {
+      "path": "data/raw/phase0/NIFTY_2014.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2014.parquet",
+      "sha256": "20b1efd1fb638471691d421b6f059a60f17239eb166165f53ea9ede53ae3cbbf",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2015.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2015.parquet",
+      "sha256": "40cebb5afe371711cb4ba5b4f3ae87d18e8ef6852b50c3ce2bced0f3230bb0e3",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2016.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2016.parquet",
+      "sha256": "8b3206c5fd5da6ba9cf923d98e12e850c817f8c8a10b9183f61381662b2f9c1d",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2017.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2017.parquet",
+      "sha256": "8aa80aa80432872868e0642bfa60df1888882e8dd85927ed13c01638fc449029",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2018.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2018.parquet",
+      "sha256": "0bb9e9ba54908790b0bc3540f334e589ab735020b31768c1e2932fbc50e97c1c",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2019.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2019.parquet",
+      "sha256": "919b35095b3d037922f8f69cb73a7cf9236fb9d6625f7dbad4ec250c7c2c7c6d",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2020.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2020.parquet",
+      "sha256": "e855f07b735790b7758570f7dd41d6f52a1af4e55c8e3b8e55142ac45d22d746",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2021.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2021.parquet",
+      "sha256": "fd37e9bbf103c415d86e5a61f7717924f5bf3804a1c16d621049f5072668e96c",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2022.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2022.parquet",
+      "sha256": "96865ff06a900fe6c9c24ca0cab32d6d858ead0d9e2a18693fe5f02de0a13dee",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2023.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2023.parquet",
+      "sha256": "f55cdf6e998ca9665b7e5ef1a77d8152a39c64a04680509407cdfe806db6f3e2",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2024.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2024.parquet",
+      "sha256": "245ff1a1a405c57d5bfbd9eba827fb248678c75fa18462065dd481b8598b5d67",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/NIFTY_2025.parquet",
+      "url": "https://huggingface.co/datasets/rissin/nse-options-intraday/resolve/main/historical_daily/NIFTY/NIFTY_2025.parquet",
+      "sha256": "6bbac1c7a52dd1a2d59e7d51873dd7efb6c8bc75e98579efc76d5e7b67f4dde8",
+      "role": "candidate option panel; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/mirror_20210301.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2021/03/fo01MAR2021bhav.csv.zip",
+      "sha256": "019c7cbd106993a4a93c3e68b16b5bd9837c6a8c60f1e53239a2a21ba6926580",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/mirror_20230102.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2023/01/fo02JAN2023bhav.csv.zip",
+      "sha256": "39233653101651ffad816ba2fc04d71f5b3e457e053ef8b5a0d043c524e9f7fc",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/mirror_20240705.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2024/07/fo05JUL2024bhav.csv.zip",
+      "sha256": "a6ba5c9f48555b4adb21c199bb2f9cd100eb2ebf05fc25b1a91feea71020474b",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/mirror_20250101.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2025/01/BhavCopy_NSE_FO_0_0_0_20250101_F_0000.csv.zip",
+      "sha256": "577513329ed5f2814323e6b0d11880e59e86653b22fc2122ee2ed1a162bffa84",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/mirror_20251231.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2025/12/BhavCopy_NSE_FO_0_0_0_20251231_F_0000.csv.zip",
+      "sha256": "b2c16a1294b0cb3450a70f257d0dcedde1a3fa48a95465d126d06d96b4ad80fe",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "phase0_samples/new.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2024/07/BhavCopy_NSE_FO_0_0_0_20240708_F_0000.csv.zip",
+      "sha256": "af47c5b8b6e0ac02da4d5a4d22d46d73527d81552a93aba99ae91590b8549d76",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "phase0_samples/old.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/04/fo13APR2020bhav.csv.zip",
+      "sha256": "5ed228c3ae9bb1a9d81fbe3088e2db94094f3f2cc199616114dce8aa360f9e80",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201030.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/10/fo30OCT2020bhav.csv.zip",
+      "sha256": "4ccdf71015021ff4bbd297f8e95e3e3f65075af77f733e08066ec48d727966be",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201102.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo02NOV2020bhav.csv.zip",
+      "sha256": "9835f7ad159145cab00af29807e972396cf5ca0fa055c464e6dc1fcad23d719c",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201103.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo03NOV2020bhav.csv.zip",
+      "sha256": "496bb0e1c309ace54d3856442ea0ebb3cc5af39781d89f28edd737807e821f73",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201104.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo04NOV2020bhav.csv.zip",
+      "sha256": "5cab9afc0060cd06628c0239d6052b1c81a64206b99c731377faf500fa42bf38",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201105.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo05NOV2020bhav.csv.zip",
+      "sha256": "fa7da61d5be50749aa6062017b460c1f38e79fbefe10f3e40d715bebf2204482",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201106.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo06NOV2020bhav.csv.zip",
+      "sha256": "babf8dc3cfe31855eaee78f586837f5b3134783f431ad3a49b52bb964e0a8cbc",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201109.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo09NOV2020bhav.csv.zip",
+      "sha256": "dfe937782df4b133b1745b5e925e50600d0588bcb148244d6d3cb074203b4a73",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201110.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo10NOV2020bhav.csv.zip",
+      "sha256": "457b92994d4cc1067c505aacf8695ba05da0941f401f01855e8635c4d3d92516",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201111.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo11NOV2020bhav.csv.zip",
+      "sha256": "1d8755edc8702b1914008f6c8e0be34ca784863fdb94dba84249ff3fcf39077d",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201112.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo12NOV2020bhav.csv.zip",
+      "sha256": "bbdc65442b2bf7c77899eb9c890a3fde7fb60704f11c5e0b28072b6bc453f774",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201113.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo13NOV2020bhav.csv.zip",
+      "sha256": "9f338ef1d47354ee498ab804d01a2d9f2b5bdc8f3ac5e7b557f5ffa41a55e9e1",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201117.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo17NOV2020bhav.csv.zip",
+      "sha256": "363bfe7c32f2d57c7e26a9b73cd82f98b9409da7224b19b433c53ef1b02733e1",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20201118.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2020/11/fo18NOV2020bhav.csv.zip",
+      "sha256": "d10580a3893f72fef31fed1785672841eaed977ef6d383a2ff50f62fb1d5c735",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/gap_20211108.zip",
+      "url": "https://raw.githubusercontent.com/SantoshSrinivas79/NSE-FNO-Data-bank/main/data/2021/11/fo08NOV2021bhav.csv.zip",
+      "sha256": "68f7123b9250302197f4a7de3b9252ce676d66ca38fe9caab375b16a929ebf6d",
+      "role": "mirrored exchange archive; rights/provenance pending"
+    },
+    {
+      "path": "data/raw/phase0/yahoo_nsei_2014_2025.parquet",
+      "url": "https://finance.yahoo.com/quote/%5ENSEI/history/",
+      "sha256": "6584bd95375a38b618908be858ded2ab772f83d39778d597d227187363e514e1",
+      "role": "Yahoo Finance via yfinance; calendar cross-check only",
+      "query": {
+        "symbol": "^NSEI",
+        "start": "2014-01-01",
+        "end_exclusive": "2026-01-01",
+        "auto_adjust": false
+      }
+    }
+  ]
+}

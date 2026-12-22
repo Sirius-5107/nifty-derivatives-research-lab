@@ -1,0 +1,1325 @@
+{
+  "annual_audit": [
+    {
+      "file": "NIFTY_2014.parquet",
+      "sha256": "20b1efd1fb638471691d421b6f059a60f17239eb166165f53ea9ede53ae3cbbf",
+      "rows": 474968,
+      "dates": 243,
+      "first": "2014-01-01",
+      "last": "2014-12-31",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 420302,
+      "positive_volume": 54666,
+      "expiry_on_or_before_trade": 1898,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 53586,
+      "eligible_dates": 243,
+      "median_eligible_contracts_per_day": 217.0,
+      "eligible_call_put_pairs": 19307,
+      "date_expiry_chains_with_at_least_five_pairs": 967,
+      "dates_with_at_least_one_five_pair_chain": 243,
+      "eligible_distinct_expiries": 25,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 474968
+      },
+      "exercise_style_column_present": true
+    },
+    {
+      "file": "NIFTY_2015.parquet",
+      "sha256": "40cebb5afe371711cb4ba5b4f3ae87d18e8ef6852b50c3ce2bced0f3230bb0e3",
+      "rows": 533036,
+      "dates": 247,
+      "first": "2015-01-01",
+      "last": "2015-12-31",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 479765,
+      "positive_volume": 53271,
+      "expiry_on_or_before_trade": 2180,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 51982,
+      "eligible_dates": 247,
+      "median_eligible_contracts_per_day": 207.0,
+      "eligible_call_put_pairs": 19429,
+      "date_expiry_chains_with_at_least_five_pairs": 920,
+      "dates_with_at_least_one_five_pair_chain": 247,
+      "eligible_distinct_expiries": 25,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 533036
+      },
+      "exercise_style_column_present": true
+    },
+    {
+      "file": "NIFTY_2016.parquet",
+      "sha256": "8b3206c5fd5da6ba9cf923d98e12e850c817f8c8a10b9183f61381662b2f9c1d",
+      "rows": 514250,
+      "dates": 246,
+      "first": "2016-01-01",
+      "last": "2016-12-30",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 459862,
+      "positive_volume": 54388,
+      "expiry_on_or_before_trade": 2158,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 53100,
+      "eligible_dates": 246,
+      "median_eligible_contracts_per_day": 211.5,
+      "eligible_call_put_pairs": 20790,
+      "date_expiry_chains_with_at_least_five_pairs": 973,
+      "dates_with_at_least_one_five_pair_chain": 246,
+      "eligible_distinct_expiries": 25,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 514250
+      },
+      "exercise_style_column_present": true
+    },
+    {
+      "file": "NIFTY_2017.parquet",
+      "sha256": "8aa80aa80432872868e0642bfa60df1888882e8dd85927ed13c01638fc449029",
+      "rows": 527414,
+      "dates": 248,
+      "first": "2017-01-02",
+      "last": "2017-12-29",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 471640,
+      "positive_volume": 55774,
+      "expiry_on_or_before_trade": 2132,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 54484,
+      "eligible_dates": 248,
+      "median_eligible_contracts_per_day": 213.0,
+      "eligible_call_put_pairs": 20925,
+      "date_expiry_chains_with_at_least_five_pairs": 928,
+      "dates_with_at_least_one_five_pair_chain": 248,
+      "eligible_distinct_expiries": 24,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 527414
+      },
+      "exercise_style_column_present": true
+    },
+    {
+      "file": "NIFTY_2018.parquet",
+      "sha256": "0bb9e9ba54908790b0bc3540f334e589ab735020b31768c1e2932fbc50e97c1c",
+      "rows": 566450,
+      "dates": 246,
+      "first": "2018-01-01",
+      "last": "2018-12-31",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 503606,
+      "positive_volume": 62844,
+      "expiry_on_or_before_trade": 2332,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 61373,
+      "eligible_dates": 246,
+      "median_eligible_contracts_per_day": 241.5,
+      "eligible_call_put_pairs": 22773,
+      "date_expiry_chains_with_at_least_five_pairs": 910,
+      "dates_with_at_least_one_five_pair_chain": 246,
+      "eligible_distinct_expiries": 24,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 566450
+      },
+      "exercise_style_column_present": true
+    },
+    {
+      "file": "NIFTY_2019.parquet",
+      "sha256": "919b35095b3d037922f8f69cb73a7cf9236fb9d6625f7dbad4ec250c7c2c7c6d",
+      "rows": 770090,
+      "dates": 244,
+      "first": "2019-01-01",
+      "last": "2019-12-31",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 689283,
+      "positive_volume": 80807,
+      "expiry_on_or_before_trade": 7868,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 76611,
+      "eligible_dates": 244,
+      "median_eligible_contracts_per_day": 316.0,
+      "eligible_call_put_pairs": 27758,
+      "date_expiry_chains_with_at_least_five_pairs": 1224,
+      "dates_with_at_least_one_five_pair_chain": 244,
+      "eligible_distinct_expiries": 65,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 770090
+      },
+      "exercise_style_column_present": true
+    },
+    {
+      "file": "NIFTY_2020.parquet",
+      "sha256": "e855f07b735790b7758570f7dd41d6f52a1af4e55c8e3b8e55142ac45d22d746",
+      "rows": 704326,
+      "dates": 237,
+      "first": "2020-01-01",
+      "last": "2020-12-31",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 590953,
+      "positive_volume": 113373,
+      "expiry_on_or_before_trade": 10507,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 106622,
+      "eligible_dates": 237,
+      "median_eligible_contracts_per_day": 458.0,
+      "eligible_call_put_pairs": 36537,
+      "date_expiry_chains_with_at_least_five_pairs": 1330,
+      "dates_with_at_least_one_five_pair_chain": 237,
+      "eligible_distinct_expiries": 72,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 704326
+      },
+      "exercise_style_column_present": false
+    },
+    {
+      "file": "NIFTY_2021.parquet",
+      "sha256": "fd37e9bbf103c415d86e5a61f7717924f5bf3804a1c16d621049f5072668e96c",
+      "rows": 508500,
+      "dates": 246,
+      "first": "2021-01-01",
+      "last": "2021-12-31",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 352049,
+      "positive_volume": 156451,
+      "expiry_on_or_before_trade": 9680,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 148430,
+      "eligible_dates": 246,
+      "median_eligible_contracts_per_day": 589.5,
+      "eligible_call_put_pairs": 55092,
+      "date_expiry_chains_with_at_least_five_pairs": 1649,
+      "dates_with_at_least_one_five_pair_chain": 246,
+      "eligible_distinct_expiries": 72,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 508500
+      },
+      "exercise_style_column_present": false
+    },
+    {
+      "file": "NIFTY_2022.parquet",
+      "sha256": "96865ff06a900fe6c9c24ca0cab32d6d858ead0d9e2a18693fe5f02de0a13dee",
+      "rows": 562041,
+      "dates": 248,
+      "first": "2022-01-03",
+      "last": "2022-12-30",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 353004,
+      "positive_volume": 209037,
+      "expiry_on_or_before_trade": 11010,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 199907,
+      "eligible_dates": 248,
+      "median_eligible_contracts_per_day": 811.5,
+      "eligible_call_put_pairs": 70102,
+      "date_expiry_chains_with_at_least_five_pairs": 1978,
+      "dates_with_at_least_one_five_pair_chain": 248,
+      "eligible_distinct_expiries": 70,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 562041
+      },
+      "exercise_style_column_present": false
+    },
+    {
+      "file": "NIFTY_2023.parquet",
+      "sha256": "f55cdf6e998ca9665b7e5ef1a77d8152a39c64a04680509407cdfe806db6f3e2",
+      "rows": 339069,
+      "dates": 245,
+      "first": "2023-01-02",
+      "last": "2023-12-29",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 161547,
+      "positive_volume": 177522,
+      "expiry_on_or_before_trade": 8829,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 169731,
+      "eligible_dates": 245,
+      "median_eligible_contracts_per_day": 688.0,
+      "eligible_call_put_pairs": 61125,
+      "date_expiry_chains_with_at_least_five_pairs": 2028,
+      "dates_with_at_least_one_five_pair_chain": 245,
+      "eligible_distinct_expiries": 68,
+      "source_counts": {
+        "nse_bhavcopy_legacy": 339069
+      },
+      "exercise_style_column_present": false
+    },
+    {
+      "file": "NIFTY_2024.parquet",
+      "sha256": "245ff1a1a405c57d5bfbd9eba827fb248678c75fa18462065dd481b8598b5d67",
+      "rows": 394150,
+      "dates": 246,
+      "first": "2024-01-01",
+      "last": "2024-12-31",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 179887,
+      "positive_volume": 214263,
+      "expiry_on_or_before_trade": 10369,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 204812,
+      "eligible_dates": 246,
+      "median_eligible_contracts_per_day": 828.0,
+      "eligible_call_put_pairs": 75677,
+      "date_expiry_chains_with_at_least_five_pairs": 2071,
+      "dates_with_at_least_one_five_pair_chain": 246,
+      "eligible_distinct_expiries": 68,
+      "source_counts": {
+        "nse_bhavcopy_udiff": 200887,
+        "nse_bhavcopy_legacy": 193263
+      },
+      "exercise_style_column_present": false
+    },
+    {
+      "file": "NIFTY_2025.parquet",
+      "sha256": "6bbac1c7a52dd1a2d59e7d51873dd7efb6c8bc75e98579efc76d5e7b67f4dde8",
+      "rows": 394283,
+      "dates": 248,
+      "first": "2025-01-01",
+      "last": "2025-12-31",
+      "non_nifty_or_non_option": 0,
+      "duplicate_key_rows": 0,
+      "invalid_key_rows": 0,
+      "negative_volume": 0,
+      "zero_volume": 162310,
+      "positive_volume": 231973,
+      "expiry_on_or_before_trade": 10406,
+      "active_positive_ohlc_eligible_excluding_expiry_day": 222764,
+      "eligible_dates": 248,
+      "median_eligible_contracts_per_day": 881.5,
+      "eligible_call_put_pairs": 85567,
+      "date_expiry_chains_with_at_least_five_pairs": 2122,
+      "dates_with_at_least_one_five_pair_chain": 248,
+      "eligible_distinct_expiries": 79,
+      "source_counts": {
+        "nse_bhavcopy_udiff": 394283
+      },
+      "exercise_style_column_present": true
+    }
+  ],
+  "comparisons": [
+    {
+      "file": "mirror_20210301.zip",
+      "sha256": "019c7cbd106993a4a93c3e68b16b5bd9837c6a8c60f1e53239a2a21ba6926580",
+      "date": "2021-03-01",
+      "format": "legacy",
+      "source_rows": 50712,
+      "nifty_options": 2218,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 2218,
+      "matched_keys": 2218,
+      "exchange_only": 0,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 2218,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 2218,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 2218,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 2218,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 2218,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 2218,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 2218,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "mirror_20230102.zip",
+      "sha256": "39233653101651ffad816ba2fc04d71f5b3e457e053ef8b5a0d043c524e9f7fc",
+      "date": "2023-01-02",
+      "format": "legacy",
+      "source_rows": 49695,
+      "nifty_options": 1714,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 1714,
+      "matched_keys": 1714,
+      "exchange_only": 0,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 1714,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 1714,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 1714,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 1714,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 1714,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 1714,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 1714,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "mirror_20240705.zip",
+      "sha256": "a6ba5c9f48555b4adb21c199bb2f9cd100eb2ebf05fc25b1a91feea71020474b",
+      "date": "2024-07-05",
+      "format": "legacy",
+      "source_rows": 33930,
+      "nifty_options": 1634,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 1634,
+      "matched_keys": 1634,
+      "exchange_only": 0,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 1634,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "mirror_20250101.zip",
+      "sha256": "577513329ed5f2814323e6b0d11880e59e86653b22fc2122ee2ed1a162bffa84",
+      "date": "2025-01-01",
+      "format": "UDiFF",
+      "source_rows": 32804,
+      "nifty_options": 1565,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 1565,
+      "matched_keys": 1565,
+      "exchange_only": 0,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 1565,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 1565,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 1565,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 1565,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 1565,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 1565,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 1565,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "mirror_20251231.zip",
+      "sha256": "b2c16a1294b0cb3450a70f257d0dcedde1a3fa48a95465d126d06d96b4ad80fe",
+      "date": "2025-12-31",
+      "format": "UDiFF",
+      "source_rows": 37334,
+      "nifty_options": 1436,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 1436,
+      "matched_keys": 1436,
+      "exchange_only": 0,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 1436,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 1436,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 1436,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 1436,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 1436,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 1436,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 1436,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "new.zip",
+      "sha256": "af47c5b8b6e0ac02da4d5a4d22d46d73527d81552a93aba99ae91590b8549d76",
+      "date": "2024-07-08",
+      "format": "UDiFF",
+      "source_rows": 34390,
+      "nifty_options": 1634,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 1634,
+      "matched_keys": 1634,
+      "exchange_only": 0,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 1634,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 1634,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "old.zip",
+      "sha256": "5ed228c3ae9bb1a9d81fbe3088e2db94094f3f2cc199616114dce8aa360f9e80",
+      "date": "2020-04-13",
+      "format": "legacy",
+      "source_rows": 43957,
+      "nifty_options": 4502,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 4502,
+      "matched_keys": 4502,
+      "exchange_only": 0,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 4502,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 4502,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 4502,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 4502,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 4502,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 4502,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 4502,
+          "mismatches": 0
+        }
+      }
+    }
+  ],
+  "calendar_crosscheck": {
+    "spot_source": "Yahoo Finance ^NSEI; reference only, not official calendar",
+    "spot_dates": 2948,
+    "option_dates": 2944,
+    "intersecting_dates": 2932,
+    "spot_only": [
+      "2020-10-30",
+      "2020-11-02",
+      "2020-11-03",
+      "2020-11-04",
+      "2020-11-05",
+      "2020-11-06",
+      "2020-11-09",
+      "2020-11-10",
+      "2020-11-11",
+      "2020-11-12",
+      "2020-11-13",
+      "2020-11-17",
+      "2020-11-18",
+      "2021-03-30",
+      "2021-11-08",
+      "2025-02-01"
+    ],
+    "options_only": [
+      "2014-01-01",
+      "2014-02-17",
+      "2014-10-23",
+      "2015-01-01",
+      "2015-04-15",
+      "2015-11-11",
+      "2016-01-01",
+      "2016-08-12",
+      "2018-01-01",
+      "2019-01-01",
+      "2019-02-13",
+      "2019-03-29"
+    ]
+  },
+  "gap_files": [
+    {
+      "file": "gap_20201030.zip",
+      "sha256": "4ccdf71015021ff4bbd297f8e95e3e3f65075af77f733e08066ec48d727966be",
+      "date": "2020-10-30",
+      "format": "legacy",
+      "source_rows": 32968,
+      "nifty_options": 1975,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 1975,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201102.zip",
+      "sha256": "9835f7ad159145cab00af29807e972396cf5ca0fa055c464e6dc1fcad23d719c",
+      "date": "2020-11-02",
+      "format": "legacy",
+      "source_rows": 33000,
+      "nifty_options": 1975,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 1975,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201103.zip",
+      "sha256": "496bb0e1c309ace54d3856442ea0ebb3cc5af39781d89f28edd737807e821f73",
+      "date": "2020-11-03",
+      "format": "legacy",
+      "source_rows": 33146,
+      "nifty_options": 1975,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 1975,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201104.zip",
+      "sha256": "5cab9afc0060cd06628c0239d6052b1c81a64206b99c731377faf500fa42bf38",
+      "date": "2020-11-04",
+      "format": "legacy",
+      "source_rows": 33426,
+      "nifty_options": 1981,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 1981,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201105.zip",
+      "sha256": "fa7da61d5be50749aa6062017b460c1f38e79fbefe10f3e40d715bebf2204482",
+      "date": "2020-11-05",
+      "format": "legacy",
+      "source_rows": 33566,
+      "nifty_options": 1985,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 1985,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201106.zip",
+      "sha256": "babf8dc3cfe31855eaee78f586837f5b3134783f431ad3a49b52bb964e0a8cbc",
+      "date": "2020-11-06",
+      "format": "legacy",
+      "source_rows": 33832,
+      "nifty_options": 1993,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 1993,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201109.zip",
+      "sha256": "dfe937782df4b133b1745b5e925e50600d0588bcb148244d6d3cb074203b4a73",
+      "date": "2020-11-09",
+      "format": "legacy",
+      "source_rows": 34092,
+      "nifty_options": 2075,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 2075,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201110.zip",
+      "sha256": "457b92994d4cc1067c505aacf8695ba05da0941f401f01855e8635c4d3d92516",
+      "date": "2020-11-10",
+      "format": "legacy",
+      "source_rows": 34544,
+      "nifty_options": 2155,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 2155,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201111.zip",
+      "sha256": "1d8755edc8702b1914008f6c8e0be34ca784863fdb94dba84249ff3fcf39077d",
+      "date": "2020-11-11",
+      "format": "legacy",
+      "source_rows": 35152,
+      "nifty_options": 2233,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 2233,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201112.zip",
+      "sha256": "bbdc65442b2bf7c77899eb9c890a3fde7fb60704f11c5e0b28072b6bc453f774",
+      "date": "2020-11-12",
+      "format": "legacy",
+      "source_rows": 35452,
+      "nifty_options": 2273,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 2273,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201113.zip",
+      "sha256": "9f338ef1d47354ee498ab804d01a2d9f2b5bdc8f3ac5e7b557f5ffa41a55e9e1",
+      "date": "2020-11-13",
+      "format": "legacy",
+      "source_rows": 35332,
+      "nifty_options": 2195,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 2195,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201117.zip",
+      "sha256": "363bfe7c32f2d57c7e26a9b73cd82f98b9409da7224b19b433c53ef1b02733e1",
+      "date": "2020-11-17",
+      "format": "legacy",
+      "source_rows": 35666,
+      "nifty_options": 2239,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 2239,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20201118.zip",
+      "sha256": "d10580a3893f72fef31fed1785672841eaed977ef6d383a2ff50f62fb1d5c735",
+      "date": "2020-11-18",
+      "format": "legacy",
+      "source_rows": 36022,
+      "nifty_options": 2259,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 2259,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "file": "gap_20211108.zip",
+      "sha256": "68f7123b9250302197f4a7de3b9252ce676d66ca38fe9caab375b16a929ebf6d",
+      "date": "2021-11-08",
+      "format": "legacy",
+      "source_rows": 66935,
+      "nifty_options": 2065,
+      "nifty_futures": 3,
+      "exchange_duplicate_key_rows": 0,
+      "candidate_duplicate_key_rows": 0,
+      "status": "compared",
+      "candidate_options": 0,
+      "matched_keys": 0,
+      "exchange_only": 2065,
+      "candidate_only": 0,
+      "fields": {
+        "open": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "high": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "low": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "close": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "settle_price": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "volume": {
+          "matches": 0,
+          "mismatches": 0
+        },
+        "oi": {
+          "matches": 0,
+          "mismatches": 0
+        }
+      }
+    }
+  ]
+}

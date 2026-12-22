@@ -1,6 +1,6 @@
 # NIFTY Derivatives Research Lab
 
-**Status: Research in progress · planning complete, data feasibility pending · 22 December 2026**
+**Status: Research in progress · Phase 0 data audit underway · 22 December 2026**
 
 A reproducible quantitative research project investigating whether arbitrage-aware volatility surfaces and stochastic volatility models improve held-out pricing and cost-adjusted hedging of NIFTY 50 index options. A separate, conditional research stream investigates whether independently estimated pricing residuals have predictive economic value after realistic frictions.
 
@@ -10,7 +10,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 
 **30-second explanation:** An option is a contract that pays based on where NIFTY finishes. Its price reflects uncertainty and demand for risk protection. We estimate that price using a simple Black benchmark, an arbitrage-constrained volatility surface and a stochastic volatility model. We test contracts and dates the models did not see, and simulate how well the models hedge the risk of real options after costs. Only if the data support a tradeable hypothesis do we investigate net risk-adjusted P&L.
 
-**Scope approved:** NIFTY 50 European index options first; daily historical data first; expand to timestamped intraday quotes, Bank NIFTY, exotics or deep hedging only when justified. Public GitHub portfolio repository, marked research-in-progress. No data has been downloaded for this study and no performance has been measured.
+**Scope approved:** NIFTY 50 European index options first; daily historical data first; expand to timestamped intraday quotes, Bank NIFTY, exotics or deep hedging only when justified. Public GitHub portfolio repository, marked research-in-progress. A candidate 2014–2025 daily option panel has been audited; no performance has been measured. See the Phase 0 report for provenance and remaining checks.
 
 ## Questions, in priority order
 
@@ -44,6 +44,8 @@ Indian index option pricing is not unexplored. Published work already compares B
 
 - [docs/WORKFLOW.md](docs/WORKFLOW.md) — collaborating in VS Code, diagrams and plots.
 
+- [docs/PHASE0_AUDIT.md](docs/PHASE0_AUDIT.md) — actual data feasibility findings, source manifest and open gates.
+
 - Later: src/, tests/, configs/, scripts/, reports/, and data manifests (not redistributed market data). Create directories only as needed.
 
-**Next:** Phase 0 — establish actual historical data coverage, rights, quote quality, contract specifications and research design. Do not fit a model before this gate.
+**Next:** Phase 0 — finish source permissions, official calendar, hedge futures and contract metadata checks; freeze the evaluation protocol before fitting a model.

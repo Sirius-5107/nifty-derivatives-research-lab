@@ -10,7 +10,7 @@
 
 - Optional licensed timestamped options/futures quotes for economic tests. No purchasing data without a separate user decision.
 
-Target provisional period 2018–2026, not a demand to manufacture missing years. Begin with small sampled files spanning different years, weekly/monthly expiries and stressed/quiet days. Then inventory actual dates. Target at least two years and 24 monthly expiry cycles with enough usable cross-sections to justify an evaluation; a pilot may be smaller. Decide minimum chain size, missingness and sample power after the data audit only, without looking at performance. Choose chronological train/validation/final dates before fitting. If insufficient, narrow claims instead of relaxing standards.
+Candidate period 2014–2025, subject to source rights, calendar reconciliation and final scope. See [Phase 0 audit](PHASE0_AUDIT.md). Do not manufacture missing years. Begin with small sampled files spanning different years, weekly/monthly expiries and stressed/quiet days. Then inventory actual dates. Target at least two years and 24 monthly expiry cycles with enough usable cross-sections to justify an evaluation; a pilot may be smaller. Decide minimum chain size, missingness and sample power after the data audit only, without looking at performance. Choose chronological train/validation/final dates before fitting. If insufficient, narrow claims instead of relaxing standards.
 
 ## Canonical schema
 

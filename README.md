@@ -1,1 +1,49 @@
-# nifty-derivatives-research-lab
+# NIFTY Derivatives Research Lab
+
+**Status: Research in progress · planning complete, data feasibility pending · 22 December 2026**
+
+A reproducible quantitative research project investigating whether arbitrage-aware volatility surfaces and stochastic volatility models improve held-out pricing and cost-adjusted hedging of NIFTY 50 index options. A separate, conditional research stream investigates whether independently estimated pricing residuals have predictive economic value after realistic frictions.
+
+## Why this project exists
+
+Indian index option pricing is not unexplored. Published work already compares Black–Scholes, practitioner Black and Heston, and studies volatility premia and smile behavior. Our contribution is an integrated modern, reproducible comparison that separates pricing accuracy, hedge effectiveness and trade economics, respects data availability and does not mistake a fitted implied volatility for a prediction.
+
+**30-second explanation:** An option is a contract that pays based on where NIFTY finishes. Its price reflects uncertainty and demand for risk protection. We estimate that price using a simple Black benchmark, an arbitrage-constrained volatility surface and a stochastic volatility model. We test contracts and dates the models did not see, and simulate how well the models hedge the risk of real options after costs. Only if the data support a tradeable hypothesis do we investigate net risk-adjusted P&L.
+
+**Scope approved:** NIFTY 50 European index options first; daily historical data first; expand to timestamped intraday quotes, Bank NIFTY, exotics or deep hedging only when justified. Public GitHub portfolio repository, marked research-in-progress. No data has been downloaded for this study and no performance has been measured.
+
+## Questions, in priority order
+
+1. Do model prices generalize to held-out strikes, maturities and future dates?
+
+2. Do the same models produce useful, stable Greeks and lower after-cost delta-hedging error?
+
+3. Can a risk-neutral density be inferred consistently, and how does it differ from realized outcomes?
+
+4. Is there a persistent residual with incremental predictive value that survives execution, costs, funding and tail risk? This is a conditional experiment, not a promised edge.
+
+## Repository map
+
+- README.md — motivation, scope, explanation, reproducibility and results links.
+
+- [docs/EXPLAINER.md](docs/EXPLAINER.md) — first principles, examples and interview discussion.
+
+- [knowledge/BRAIN.md](knowledge/BRAIN.md) — indexed problem-to-reference guide; knowledge cards and research decisions.
+
+- [knowledge/LITERATURE_SURVEY.md](knowledge/LITERATURE_SURVEY.md) — original annotated survey.
+
+- [docs/RESEARCH_PLAN.md](docs/RESEARCH_PLAN.md) — stage gates, hypotheses and execution order.
+
+- [docs/DATA_AND_EXECUTION.md](docs/DATA_AND_EXECUTION.md) — data contract, provenance, quality, frictions.
+
+- [docs/EXPERIMENT_PROTOCOL.md](docs/EXPERIMENT_PROTOCOL.md) — benchmarks, splits, metrics, ledger and evidence requirements.
+
+- [docs/DELIVERABLES_AND_RISKS.md](docs/DELIVERABLES_AND_RISKS.md) — artifacts and limitations.
+
+- [docs/HANDOFF.md](docs/HANDOFF.md) — decision log and next task.
+
+- [docs/WORKFLOW.md](docs/WORKFLOW.md) — collaborating in VS Code, diagrams and plots.
+
+- Later: src/, tests/, configs/, scripts/, reports/, and data manifests (not redistributed market data). Create directories only as needed.
+
+**Next:** Phase 0 — establish actual historical data coverage, rights, quote quality, contract specifications and research design. Do not fit a model before this gate.

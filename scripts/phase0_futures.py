@@ -184,6 +184,41 @@ def acquire(item: dict, commit: str, samples: dict[str, Path]) -> dict:
         return {"date": item["date"], "status": "failed", "error": f"{type(exc).__name__}: {exc}"}
 
 
+def legacy_lot_diagnostic(frame: pd.DataFrame) -> dict:
+    """Compare exchange-circular lot schedule to observable turnover bounds.
+
+    This does NOT populate the missing legacy lot_size field. A circular schedule
+    and compatible turnover are useful corroboration, not contract master data.
+    The sample ends with migration to UDiFF in July 2024; only the legacy period
+    is covered by this diagnostic. Turnover is reported in lakh INR rounded to
+    0.01 lakh (allow 500 INR rounding in either direction).
+    """
+    legacy = frame.loc[frame.schema.eq("legacy")].copy()
+    usable = legacy.loc[legacy.volume_raw.gt(0) & legacy.turnover_raw.gt(0) &
+                        legacy.low.gt(0) & legacy.high.ge(legacy.low)].copy()
+    # NSE/FAOP/47854: July 2021 and later maturities first revised, effective
+    # April 30 2021; NSE/FAOP/61415: all live contracts from April 26 2024.
+    expected = pd.Series(75, index=usable.index, dtype=int)
+    expected.loc[usable.date.ge("2021-04-30") & usable.expiry.ge("2021-07-01")] = 50
+    expected.loc[usable.date.ge("2024-04-26")] = 25
+    turnover = usable.turnover_raw * 100_000
+    lower = (turnover - 500) / (usable.volume_raw * usable.high)
+    upper = (turnover + 500) / (usable.volume_raw * usable.low)
+    supported = expected.ge(lower) & expected.le(upper)
+    candidates = pd.DataFrame({lot: lower.le(lot) & upper.ge(lot) for lot in (25, 50, 75)})
+    matches = candidates.sum(axis=1)
+    return {"method": "Circular-schedule lot corroboration via turnover in INR / contracts / OHLC bounds; +/-500 INR rounding; candidates restricted to 25,50,75; raw lot_size untouched",
+            "circulars": ["https://archives.nseindia.com/content/circulars/FAOP47854.pdf",
+                          "https://nsearchives.nseindia.com/content/circulars/FAOP61415.pdf"],
+            "legacy_rows": int(len(legacy)), "usable_rows": int(len(usable)),
+            "circular_implied_lot_counts": {str(k): int(v) for k, v in expected.value_counts().sort_index().items()},
+            "circular_implied_lot_inside_bounds_rows": int(supported.sum()),
+            "zero_candidate_rows": int(matches.eq(0).sum()),
+            "multiple_candidates_rows": int(matches.gt(1).sum()),
+            "unique_candidate_rows": int(matches.eq(1).sum()),
+            "incompatible_circular_lot_date_expiry": usable.loc[~supported, ["date", "expiry"]].to_dict(orient="records"),
+            "authoritative_contract_master_still_required": True}
+
 def audit(manifest: dict) -> dict:
     selected = {item["date"]: item for item in manifest["archives"]}
     records, acquired, rejected = [], set(), []
@@ -235,6 +270,8 @@ def audit(manifest: dict) -> dict:
                        "non_expiry_close_settlement_mismatch_rows": int((mismatch & frame.expiry.gt(frame.date)).sum()),
                        "udiff_turnover_units_check_rows": int(has_turnover.sum()),
                        "udiff_turnover_implied_avg_price_in_ohlc_rows": int((has_turnover & turnover_avg.between(frame.low - .05, frame.high + .05)).sum())})
+    if not frame.empty:
+        report["legacy_lot_circular_diagnostic"] = legacy_lot_diagnostic(frame)
     reference = ROOT / "data/raw/phase0/yahoo_nsei_2014_2025.parquet"
     if reference.exists():
         spot = {str(d.date()) for d in pd.read_parquet(reference).index if FIRST <= d.date() <= LAST}

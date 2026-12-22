@@ -4,6 +4,8 @@
 
 ## 1. Session reconciliation
 
+**Second audit update:** Official annual reports independently identify two further F&O sessions missed by all three spot sources and the option panel: [22 March 2014 (special session)](https://nsearchives.nseindia.com/global/content/about_us/NSEIL_Annual_Report_2014.pdf#page=17) and [28 February 2015 (budget Saturday)](https://nsearchives.nseindia.com/global/content/about_us/NSEIL_Annual_Report_2015.pdf#page=12). Current corroborated union is **2,970 dates**, 2,958 option-backed, 12 unresolved (99.596% of this known universe). Earlier ten-gap comparison below is retained as the intermediate audit. This is still not an official complete calendar.
+
 An exchange session need not fall on a weekday. In particular, budget-day sessions, Diwali Muhurat trading and disaster-recovery live sessions may occur on weekends. A generic business-day calendar or a single vendor's index-price series is therefore insufficient.
 
 | Population | Distinct dates |

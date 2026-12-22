@@ -2,6 +2,8 @@
 
 **22 December 2026 | Candidate data only; gate not yet closed.** No model has been fitted, and no hedging or trading return has been measured. This report updates [the initial audit](PHASE0_AUDIT.md); preserve its original counts as the before-recovery comparison.
 
+**Update:** [Phase 0 closeout](PHASE0_CLOSEOUT.md) supersedes intermediate futures, calendar and joined counts.
+
 ## What we did, and why
 
 Four parallel workstreams: recover and normalize the historical option panel; acquire dated futures contracts for hedging; construct a bounded INR discount-rate proxy; reconcile exceptional trading sessions and contract conventions. This is a feasibility test, not a search for the best model or a profitable sample.

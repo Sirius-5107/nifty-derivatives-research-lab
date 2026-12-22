@@ -1,6 +1,6 @@
 # NIFTY Derivatives Research Lab
 
-**Status: Research in progress · Phase 0 data audit underway · 22 December 2026**
+**Status: Research in progress · Phase 0 candidate audit complete; empirical-use gate open · 22 December 2026**
 
 A reproducible quantitative research project investigating whether arbitrage-aware volatility surfaces and stochastic volatility models improve held-out pricing and cost-adjusted hedging of NIFTY 50 index options. A separate, conditional research stream investigates whether independently estimated pricing residuals have predictive economic value after realistic frictions.
 
@@ -47,6 +47,10 @@ Indian index option pricing is not unexplored. Published work already compares B
 - [docs/PHASE0_AUDIT.md](docs/PHASE0_AUDIT.md) — actual data feasibility findings, source manifest and open gates.
 
 - [docs/PHASE0_INTEGRATION.md](docs/PHASE0_INTEGRATION.md) — recovered options, rate proxies, futures acquisition and joined coverage.
+
+- [docs/PHASE0_CLOSEOUT.md](docs/PHASE0_CLOSEOUT.md) — final feasibility checks and empirical-use blockers.
+
+- [docs/PHASE0_PERMISSIONS.md](docs/PHASE0_PERMISSIONS.md) — source permissions and official academic access request draft.
 
 - [docs/PHASE0_CALENDAR.md](docs/PHASE0_CALENDAR.md) — special sessions and historical contract conventions.
 

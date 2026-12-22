@@ -38,6 +38,8 @@ SOURCES = {
 # Sources corroborate the existence of trading, not the quality of the entire
 # option chain or the accuracy of prices in any secondary spot dataset.
 SESSION_EVIDENCE = {
+    "2014-03-22": "https://nsearchives.nseindia.com/global/content/about_us/NSEIL_Annual_Report_2014.pdf#page=17",
+    "2015-02-28": "https://nsearchives.nseindia.com/global/content/about_us/NSEIL_Annual_Report_2015.pdf#page=12",
     "2014-01-01": "https://www.moneycontrol.com/news/business/markets/sensex-ends-flat1st-day2014-midcap-smallcap-shine-1364953.html",
     "2014-02-17": "https://www.moneycontrol.com/news/business/markets/live-market-updates-sensex-ends97-pts-bank-nifty-gains-1-mm-soars-3-1154679.html",
     "2014-10-23": "https://www.business-standard.com/article/reuters/sensex-gains-in-special-trading-session-on-diwali-114102300576_1.html",
@@ -162,7 +164,8 @@ def main(fetch=False):
         if len(dates) != 1:
             raise ValueError(f"Expected exactly one option trade date in {path}")
         gap_dates.update(dates)
-    extended = option_dates | yahoo_dates | spot_reference_dates | gap_dates
+    evidence_dates = set(pd.to_datetime(list(SESSION_EVIDENCE)))
+    extended = option_dates | yahoo_dates | spot_reference_dates | gap_dates | evidence_dates
     covered = option_dates | gap_dates
     unresolved = date_strings(extended-covered)
     new_extras = date_strings(spot_reference_dates-option_dates-yahoo_dates)
@@ -178,6 +181,7 @@ def main(fetch=False):
         "secondary_spot_comparisons": comparisons,
         "additional_neither_raw_options_nor_yahoo": new_extras,
         "recovered_gap_zip_dates": date_strings(gap_dates-option_dates),
+        "official_evidence_only_dates": date_strings(evidence_dates-option_dates-yahoo_dates-spot_reference_dates-gap_dates),
         "observed_union_dates": len(extended),
         "covered_by_raw_or_recovered_option_zip": len(covered),
         "coverage_fraction_of_observed_union": len(covered)/len(extended),

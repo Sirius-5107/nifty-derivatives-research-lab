@@ -1,0 +1,59 @@
+# Phase 0 — data access, permissions and provenance gate
+
+**Reviewed 22 December 2026. Gate: OPEN.** This is a practical source and use review, not a legal opinion or a statement that NSE has approved this project. No permission request has been sent, no agreement executed and no paid service arranged. Access to a file does not by itself establish permission to use or republish it.
+
+## What the official sources establish
+
+| Source | What is established | What is not established |
+|---|---|---|
+| [SEBI circular, 20 Dec 2024](https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734693561713.pdf), §3 | Academic research/publication framework for accredited institutions: first-basket data can be shared by the originator. Public website data and qualifying voluminous data are covered. The latter may be supplied without charge up to 2 GB per researcher per year when no extra computation is needed; larger/processed requests may incur costs. | A blanket right for individuals to republish an exchange dataset or conduct commercial trading research. Eligibility, exact requested fields, cost and approvals still depend on the relevant source. |
+| [NSE July 2025 research data list](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf), §2.2 | Free research categories include equity-derivative contract specifications, contract-level prices and volumes, daily archive reports, settlement prices and open interest. [Official archive](https://www.nseindia.com/all-reports-derivatives) and [contract-level reports](https://www.nseindia.com/report-detail/fo_eq_security) are primary sources. | Complete 2014–2025 machine-readable bulk history, an open-data license or redistribution terms. Our attempted direct archive downloads were not a reliable full-history acquisition route. |
+| [NSE Economic Policy Research — Data for Research](https://www.nse.in/static/research/initiatives-data-for-research) | Official request route for approved academic, non-commercial research: download the data-seeking form and submit it to `nseri@nse.co.in`. | No approval has been obtained. Project purpose, institutional eligibility, data source, scope, processing/storage and publication restrictions need confirmation. |
+| [NSE Market Data Portal — Raw Data for Research](https://data.nseindia.com/raw-data) | Joint SEBI/NSE portal advertises annual EOD CSV downloads for analysis and academic/market research. Its [equity-derivatives page](https://data.nseindia.com/equity-derivatives) identifies a daily underlying-security-wise trading dataset. | The public description alone does not demonstrate availability of NIFTY contract-level expiry/strike/call-put OHLC, settlement, lot size or full 2014–2025 coverage. Inspect a supplied sample before relying on it; aggregated underlying-level turnover cannot replace an option chain. It does not establish publication or simulation rights. |
+| [NSE Data Sharing and Usage Policy](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/NSE_Data_Sharing%26Usage_Policy.pdf), §§5, 6–9; [alternate published version](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/NSE_DataUsageandSharingPolicy.pdf), §§8–10 | Exchange retains ownership; agreement governs usage and redistribution. Non-commercial/research access has special documentation and an application route. The newer published version has a separate case-specific trial for prospective/new trading clients to assess strategies, ordinarily up to six months of historical order/trade data (longer up to twelve months with written approvals). | This trial is not the same as student research access. It is not assumed that a student project qualifies. Research access is not a commercial strategy license. Confirm which version and agreement apply. |
+| [NSE website terms](https://www.nseindia.com/static/nse-terms-of-use), clauses 8–9 | The site terms restrict reuse of content, virtual-trading/simulation uses, and systematic automated collection. The data policy also addresses online gaming, virtual trading and simulation. | Whether non-commercial, offline quantitative pricing/hedging backtests under a specific institutional research agreement qualify for an authorized exception. Obtain express clarification, not a presumption that downloading files or academic intent resolves this. Do not circumvent blocking or launch a new automated NSE website harvest. |
+
+For commercial trading, sale of data/models as data products, live feeds or public simulators, pursue a separate appropriate NSE Data & Analytics authorization rather than repurposing an academic arrangement. The planned portfolio research is offline, exploratory and non-commercial; a future tradable edge is a research question, not permission to deploy a strategy.
+
+## Candidate datasets already acquired
+
+- [Hugging Face `rissin/nse-options-intraday`](https://huggingface.co/datasets/rissin/nse-options-intraday): author labels the dataset `other` rather than a standard open license, describes the daily component as derived from NSE reports and the separate minute data as sourced from Upstox. The description is not an NSE grant. Only daily NIFTY 2014–2025 was acquired for the candidate audit, not the Upstox stream. Treat future research use and public dissemination as unconfirmed; request either confirmation of permitted provenance/use or official replacement files.
+- [GitHub `SantoshSrinivas79/NSE-FNO-Data-bank`](https://github.com/SantoshSrinivas79/NSE-FNO-Data-bank): MIT covers the repository code, not the exchange data. Its data notice preserves NSE rights and says it is unofficial. The archive's matching sample counts support fidelity, not legal authorization. Do not infer that its public Git history licenses the ZIPs or the normalized derivatives panel.
+- [Measure of India, T-bill 91-day](https://measure.thisindianlife.today/data/rates-tbill-91/), [182-day](https://measure.thisindianlife.today/data/rates-tbill-182/), [364-day](https://measure.thisindianlife.today/data/rates-tbill-364/): compilation/layout offered under CC BY 4.0, figures remain subject to the source agency terms. Independently verified yields against RBI official Handbook tables; this does not license their redistribution. Prefer RBI direct data access when feasible.
+- Yahoo Finance via yfinance is a separate third-party calendar cross-check only. Neither the download wrapper nor the publicly accessible history confers rights to export market data. No Yahoo contract-price substitution, daily bid-ask, or executable timestamp is assumed.
+
+## Publication and use rules for this repository
+
+1. Keep audit raw ZIPs/Parquets, CSVs, reconstructed contract panels, row-level trades, full volatility surfaces, price-residual tables and licensed input snapshots local and Git-ignored pending authorization. Do not relay them to third parties or share an extract as a workaround; comply with any access, retention and deletion terms received.
+2. Public repo can contain original methodology/code, mathematical tests with **synthetic** data, source citations, hashes of inputs and high-level feasibility metadata. Do not assert a public data license merely because code is open. Before releasing actual model results, confirm permission for non-reconstructable aggregate error metrics, plots and research reports derived from market data.
+3. Reassess institutional approval and the agreed use before comparative pricing, hedge/P&L backtesting or more market-data acquisition. Until then prepare code with synthetic fixtures and keep results conditional. If permission is denied or unavailable, switch to appropriately authorized data or narrow scope to a synthetic methods study.
+4. No commercial/live execution, public trading simulator, redistribution of historical data, systematic NSE site collection or claim of quote-backed profitability is authorized by this review.
+
+## Rate proxy review
+
+The 91/182/364-day dated auction yields are primary-auction proxies, not executable secondary-market or collateral funding rates. RBI's [government securities FAQ](https://rbi.org.in/scripts/FS_FAQs.aspx?Id=79), Q25–26, supports an ACT/365 simple annual yield convention; using `log(1 + y*T)/T` for a decimal continuous zero rate is consistent with converting the reported simple annual yield. The existing 8-calendar-day availability lag is a deliberately conservative approximation to a weekly publication cycle ([MoSPI 2024 dataset compendium, Treasury-bill/government-security auctions, p.102](https://mospi.gov.in/sites/default/files/publication_reports/Compendium_of_Datasets_and_Registries_in_India_2024_1.pdf?download=1#page=102)); exact historical timestamps and point-in-time snapshots remain unavailable. Lag by one additional session or test alternate conservative lags as a pre-specified sensitivity; an actual same-day release should only be used once timing is verified. The interpolation is in log-discount factors between available tenors, holding the 91-day zero fixed below 91 days and rejecting maturities beyond 364 or missing/stale brackets. No code change is needed for the baseline assumption; distinguish discount proxy from funding rate in any later P&L model. Update the broken archived compendium link in the rate manifest/script when convenient and use the working edition above.
+
+## Draft institutional data request (not sent)
+
+**To:** `nseri@nse.co.in` (official research route; attach the completed data-seeking form if the user approves).
+
+**Subject:** Request for NIFTY 50 historical equity derivatives data for academic option-pricing research
+
+Dear NSE Economic Policy Research team,
+
+I am an IIT (BHU) student working on a non-commercial academic/portfolio research project investigating option-pricing accuracy, arbitrage-aware volatility surfaces, and out-of-sample hedging error for NIFTY 50 European index options. I would appreciate guidance on the appropriate access process and permitted use under the research data-sharing policy. I can provide institutional details, project objectives and faculty guidance if required.
+
+I request daily historical data for 1 January 2014 through 31 December 2025, limited to NIFTY 50:
+
+- Equity derivatives daily archives (legacy and UDiFF) or equivalent contract-level data for index options and futures: trading date, strike, expiry, call/put, OHLC, settlement, volume, open interest, contract symbol/instrument type, and underlying reference price where available.
+- Dated instrument/contract specifications, expiry calendars (including exceptional trading sessions), market lot sizes and changes, and settlement/index-close conventions; official daily NIFTY index closes if available.
+- Clarification of volume/open-interest units, schema changes, and whether the research portal can supply these fields and historical coverage. If full history is unavailable, a proposed shorter official-data window or approved sample is welcome.
+
+Please advise whether the authorized data can be used for offline, non-commercial held-out pricing comparisons, historical hedge-error and marked-P&L simulations (not live or public virtual trading), and academic reporting of non-reconstructable aggregate metrics and charts in a public GitHub research report. The original market data and reconstructed contract-level datasets would not be redistributed. Please confirm whether a specific agreement, confidentiality undertaking, fees, or institutional/faculty endorsement is required, and whether datasets currently repackaged from NSE daily archives by third parties are acceptable for this use or must be replaced by official downloads.
+
+Thank you for your guidance.
+
+Regards,
+[Student's name]
+IIT (BHU) Varanasi
+[Institutional email / programme / faculty supervisor if applicable]

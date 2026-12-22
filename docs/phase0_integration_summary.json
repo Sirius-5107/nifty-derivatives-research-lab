@@ -235,38 +235,38 @@
   "futures": {
     "mirror_commit": "0e793a9aa7c0c6e0925cebfa90305ec9729ad11d",
     "inventory_dates": 1416,
-    "acquired_dates": 515,
+    "acquired_dates": 1416,
     "first_inventory_date": "2020-04-13",
     "last_inventory_date": "2025-12-31",
     "inventory_bytes": 1108440730,
     "rejected_chunks": [],
-    "acquired_rows": 1545,
-    "complete_against_inventory": false,
+    "acquired_rows": 4248,
+    "complete_against_inventory": true,
     "calendar_is_not_official": true,
     "rights_status": "Candidate mirror, permission and provenance not established by access",
     "first_acquired": "2020-04-13",
     "last_acquired": "2025-12-31",
     "dates_by_year": {
-      "2020": 14,
-      "2021": 4,
-      "2022": 1,
-      "2023": 2,
+      "2020": 182,
+      "2021": 247,
+      "2022": 248,
+      "2023": 245,
       "2024": 246,
       "2025": 248
     },
     "rows_by_schema": {
-      "UDiFF": 1107,
-      "legacy": 438
+      "legacy": 3141,
+      "UDiFF": 1107
     },
     "duplicate_date_expiry_rows": 0,
     "records_per_date_histogram": {
-      "3": 515
+      "3": 1416
     },
-    "positive_volume_rows": 1545,
-    "expiry_day_rows": 24,
-    "non_expiry_mark_eligible_rows": 1521,
-    "non_expiry_mark_eligible_dates": 515,
-    "missing_lot_size_rows": 438,
+    "positive_volume_rows": 4248,
+    "expiry_day_rows": 69,
+    "non_expiry_mark_eligible_rows": 4179,
+    "non_expiry_mark_eligible_dates": 1416,
+    "missing_lot_size_rows": 3141,
     "observed_lot_sizes": [
       25.0,
       65.0,
@@ -275,10 +275,30 @@
     "nonpositive_open_interest_rows": 0,
     "actual_expiry_present_rows": 1107,
     "actual_expiry_differs_rows": 0,
-    "close_settlement_mismatch_rows": 24,
+    "close_settlement_mismatch_rows": 69,
     "non_expiry_close_settlement_mismatch_rows": 0,
     "udiff_turnover_units_check_rows": 1107,
     "udiff_turnover_implied_avg_price_in_ohlc_rows": 1107,
+    "legacy_lot_circular_diagnostic": {
+      "method": "Circular-schedule lot corroboration via turnover in INR / contracts / OHLC bounds; +/-500 INR rounding; candidates restricted to 25,50,75; raw lot_size untouched",
+      "circulars": [
+        "https://archives.nseindia.com/content/circulars/FAOP47854.pdf",
+        "https://nsearchives.nseindia.com/content/circulars/FAOP61415.pdf"
+      ],
+      "legacy_rows": 3141,
+      "usable_rows": 3141,
+      "circular_implied_lot_counts": {
+        "25": 144,
+        "50": 2159,
+        "75": 838
+      },
+      "circular_implied_lot_inside_bounds_rows": 3141,
+      "zero_candidate_rows": 0,
+      "multiple_candidates_rows": 0,
+      "unique_candidate_rows": 3141,
+      "incompatible_circular_lot_date_expiry": [],
+      "authoritative_contract_master_still_required": true
+    },
     "yahoo_spot_reference": {
       "dates": 1418,
       "reference_only_vs_inventory": [
@@ -575,29 +595,29 @@
       "paired_strikes": 376808
     },
     "hedge_window_any_live_future": {
-      "dates": 515,
-      "chains": 6282,
-      "option_rows": 438944,
-      "paired_strikes": 165267
+      "dates": 1416,
+      "chains": 18571,
+      "option_rows": 1031735,
+      "paired_strikes": 376808
     },
     "hedge_window_exact_expiry_future": {
-      "dates": 515,
-      "chains": 1521,
-      "option_rows": 214968,
-      "paired_strikes": 86035
+      "dates": 1416,
+      "chains": 4179,
+      "option_rows": 508580,
+      "paired_strikes": 202826
     },
     "hedge_window_live_future_and_rate": {
-      "dates": 514,
-      "chains": 4878,
-      "option_rows": 430071,
-      "paired_strikes": 162832
+      "dates": 1415,
+      "chains": 14340,
+      "option_rows": 1009938,
+      "paired_strikes": 371932
     },
     "rates_status": "lagged auction-yield proxy; bounded to 364 days",
     "futures_status": {
-      "source_rows": 1545,
-      "source_dates": 515,
-      "live_rows": 1521,
-      "live_dates": 515,
+      "source_rows": 4248,
+      "source_dates": 1416,
+      "live_rows": 4179,
+      "live_dates": 1416,
       "first": "2020-04-13",
       "last": "2025-12-31"
     },
@@ -772,16 +792,16 @@
           "paired_strikes": 38483
         },
         "any_live_future": {
-          "dates": 14,
-          "chains": 188,
-          "option_rows": 6766,
-          "paired_strikes": 2411
+          "dates": 182,
+          "chains": 2411,
+          "option_rows": 85402,
+          "paired_strikes": 28972
         },
         "exact_expiry_future": {
-          "dates": 14,
-          "chains": 42,
-          "option_rows": 3406,
-          "paired_strikes": 1381
+          "dates": 182,
+          "chains": 537,
+          "option_rows": 46259,
+          "paired_strikes": 18130
         }
       },
       "2021": {
@@ -798,16 +818,16 @@
           "paired_strikes": 54903
         },
         "any_live_future": {
-          "dates": 4,
-          "chains": 52,
-          "option_rows": 2389,
-          "paired_strikes": 890
+          "dates": 247,
+          "chains": 3196,
+          "option_rows": 149119,
+          "paired_strikes": 55365
         },
         "exact_expiry_future": {
-          "dates": 4,
-          "chains": 12,
-          "option_rows": 1077,
-          "paired_strikes": 449
+          "dates": 247,
+          "chains": 729,
+          "option_rows": 75785,
+          "paired_strikes": 30835
         }
       },
       "2022": {
@@ -824,16 +844,16 @@
           "paired_strikes": 69456
         },
         "any_live_future": {
-          "dates": 1,
-          "chains": 13,
-          "option_rows": 720,
-          "paired_strikes": 258
+          "dates": 248,
+          "chains": 3809,
+          "option_rows": 199907,
+          "paired_strikes": 70102
         },
         "exact_expiry_future": {
-          "dates": 1,
-          "chains": 3,
-          "option_rows": 293,
-          "paired_strikes": 119
+          "dates": 248,
+          "chains": 732,
+          "option_rows": 94650,
+          "paired_strikes": 37540
         }
       },
       "2023": {
@@ -850,16 +870,16 @@
           "paired_strikes": 60033
         },
         "any_live_future": {
-          "dates": 2,
-          "chains": 27,
-          "option_rows": 1493,
-          "paired_strikes": 464
+          "dates": 245,
+          "chains": 3153,
+          "option_rows": 169731,
+          "paired_strikes": 61125
         },
         "exact_expiry_future": {
-          "dates": 2,
-          "chains": 6,
-          "option_rows": 601,
-          "paired_strikes": 221
+          "dates": 245,
+          "chains": 723,
+          "option_rows": 82295,
+          "paired_strikes": 32456
         }
       },
       "2024": {
@@ -1042,10 +1062,16 @@
       "2020-11-18",
       "2021-11-08"
     ],
-    "observed_union_dates": 2968,
+    "official_evidence_only_dates": [
+      "2014-03-22",
+      "2015-02-28"
+    ],
+    "observed_union_dates": 2970,
     "covered_by_raw_or_recovered_option_zip": 2958,
-    "coverage_fraction_of_observed_union": 0.9966307277628033,
+    "coverage_fraction_of_observed_union": 0.9959595959595959,
     "unresolved_option_dates": [
+      "2014-03-22",
+      "2015-02-28",
       "2016-10-30",
       "2019-10-27",
       "2020-02-01",
@@ -1058,6 +1084,8 @@
       "2025-02-01"
     ],
     "unresolved_with_source": {
+      "2014-03-22": "https://nsearchives.nseindia.com/global/content/about_us/NSEIL_Annual_Report_2014.pdf#page=17",
+      "2015-02-28": "https://nsearchives.nseindia.com/global/content/about_us/NSEIL_Annual_Report_2015.pdf#page=12",
       "2016-10-30": "https://nsearchives.nseindia.com/global/content/about_us/annualreport16-17-1.pdf",
       "2019-10-27": "https://www.steelcitynettrade.com/Circulars/Muhurat%20Trading%20session%20on%20account%20of%20Diwali%202019_1.pdf",
       "2020-02-01": "https://nsearchives.nseindia.com/content/circulars/FAOP43291.pdf",
@@ -1200,6 +1228,135 @@
           "last": "2025-07-31"
         }
       }
+    }
+  },
+  "continuity": {
+    "definition": "consecutive candidate option marks + rate + exact-expiry non-expiry futures marks on every currently known session; a horizon h requires h+1 marks; no gap filling; no exercise-day payoff or lot validation",
+    "known_calendar_dates": 2970,
+    "overall": {
+      "runs": 46650,
+      "observations": 508069,
+      "possible_start_observations_by_horizon_sessions": {
+        "1": 461419,
+        "5": 367159,
+        "10": 290895,
+        "20": 179029
+      },
+      "distinct_expiries": 73
+    },
+    "run_start_year": {
+      "2020": {
+        "runs": 4632,
+        "observations": 50027,
+        "possible_start_observations_by_horizon_sessions": {
+          "1": 45395,
+          "5": 35463,
+          "10": 27220,
+          "20": 15495
+        },
+        "distinct_expiries": 11
+      },
+      "2021": {
+        "runs": 6310,
+        "observations": 78683,
+        "possible_start_observations_by_horizon_sessions": {
+          "1": 72373,
+          "5": 58962,
+          "10": 47646,
+          "20": 30264
+        },
+        "distinct_expiries": 15
+      },
+      "2022": {
+        "runs": 7946,
+        "observations": 95411,
+        "possible_start_observations_by_horizon_sessions": {
+          "1": 87465,
+          "5": 72070,
+          "10": 59713,
+          "20": 40347
+        },
+        "distinct_expiries": 15
+      },
+      "2023": {
+        "runs": 6415,
+        "observations": 79429,
+        "possible_start_observations_by_horizon_sessions": {
+          "1": 73014,
+          "5": 58720,
+          "10": 46230,
+          "20": 28288
+        },
+        "distinct_expiries": 15
+      },
+      "2024": {
+        "runs": 10887,
+        "observations": 103152,
+        "possible_start_observations_by_horizon_sessions": {
+          "1": 92265,
+          "5": 70104,
+          "10": 52702,
+          "20": 28643
+        },
+        "distinct_expiries": 15
+      },
+      "2025": {
+        "runs": 10460,
+        "observations": 101367,
+        "possible_start_observations_by_horizon_sessions": {
+          "1": 90907,
+          "5": 71840,
+          "10": 57384,
+          "20": 35992
+        },
+        "distinct_expiries": 16
+      }
+    },
+    "limitations": "Overlapping potential starts, not independent episodes or trades; known calendar is incomplete; original expiry labels and daily marks not executable"
+  },
+  "integrity": {
+    "verified": [
+      "data/raw/phase0/NIFTY_2014.parquet",
+      "data/raw/phase0/NIFTY_2015.parquet",
+      "data/raw/phase0/NIFTY_2016.parquet",
+      "data/raw/phase0/NIFTY_2017.parquet",
+      "data/raw/phase0/NIFTY_2018.parquet",
+      "data/raw/phase0/NIFTY_2019.parquet",
+      "data/raw/phase0/NIFTY_2020.parquet",
+      "data/raw/phase0/NIFTY_2021.parquet",
+      "data/raw/phase0/NIFTY_2022.parquet",
+      "data/raw/phase0/NIFTY_2023.parquet",
+      "data/raw/phase0/NIFTY_2024.parquet",
+      "data/raw/phase0/NIFTY_2025.parquet",
+      "data/raw/phase0/mirror_20210301.zip",
+      "data/raw/phase0/mirror_20230102.zip",
+      "data/raw/phase0/mirror_20240705.zip",
+      "data/raw/phase0/mirror_20250101.zip",
+      "data/raw/phase0/mirror_20251231.zip",
+      "phase0_samples/new.zip",
+      "phase0_samples/old.zip",
+      "data/raw/phase0/gap_20201030.zip",
+      "data/raw/phase0/gap_20201102.zip",
+      "data/raw/phase0/gap_20201103.zip",
+      "data/raw/phase0/gap_20201104.zip",
+      "data/raw/phase0/gap_20201105.zip",
+      "data/raw/phase0/gap_20201106.zip",
+      "data/raw/phase0/gap_20201109.zip",
+      "data/raw/phase0/gap_20201110.zip",
+      "data/raw/phase0/gap_20201111.zip",
+      "data/raw/phase0/gap_20201112.zip",
+      "data/raw/phase0/gap_20201113.zip",
+      "data/raw/phase0/gap_20201117.zip",
+      "data/raw/phase0/gap_20201118.zip",
+      "data/raw/phase0/gap_20211108.zip",
+      "data/raw/phase0/yahoo_nsei_2014_2025.parquet"
+    ],
+    "missing": [],
+    "mismatch": [],
+    "counts": {
+      "verified": 34,
+      "missing": 0,
+      "mismatch": 0
     }
   }
 }

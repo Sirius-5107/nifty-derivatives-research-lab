@@ -46,6 +46,10 @@ Indian index option pricing is not unexplored. Published work already compares B
 
 - [docs/PHASE0_AUDIT.md](docs/PHASE0_AUDIT.md) — actual data feasibility findings, source manifest and open gates.
 
+- [docs/PHASE0_INTEGRATION.md](docs/PHASE0_INTEGRATION.md) — recovered options, rate proxies, futures acquisition and joined coverage.
+
+- [docs/PHASE0_CALENDAR.md](docs/PHASE0_CALENDAR.md) — special sessions and historical contract conventions.
+
 - Later: src/, tests/, configs/, scripts/, reports/, and data manifests (not redistributed market data). Create directories only as needed.
 
 **Next:** Phase 0 — finish source permissions, official calendar, hedge futures and contract metadata checks; freeze the evaluation protocol before fitting a model.

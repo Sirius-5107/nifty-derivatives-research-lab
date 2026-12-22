@@ -1,0 +1,1205 @@
+{
+  "options": {
+    "status": "local candidate only; no forward fill or execution claims",
+    "summary": [
+      {
+        "year": 2014,
+        "base_rows": 474968,
+        "added_rows": 0,
+        "total_rows": 474968,
+        "observed_dates": 243,
+        "preliminarily_eligible": 53586,
+        "paired_strikes": 19307,
+        "chains_with_at_least_five_pairs": 967,
+        "eligible_maturity_counts": {
+          "1-7": 5297,
+          "8-30": 17257,
+          "31-90": 21585,
+          "91-180": 4357,
+          "181+": 5090
+        }
+      },
+      {
+        "year": 2015,
+        "base_rows": 533036,
+        "added_rows": 0,
+        "total_rows": 533036,
+        "observed_dates": 247,
+        "preliminarily_eligible": 51982,
+        "paired_strikes": 19429,
+        "chains_with_at_least_five_pairs": 920,
+        "eligible_maturity_counts": {
+          "1-7": 5289,
+          "8-30": 17876,
+          "31-90": 21155,
+          "91-180": 3071,
+          "181+": 4591
+        }
+      },
+      {
+        "year": 2016,
+        "base_rows": 514250,
+        "added_rows": 0,
+        "total_rows": 514250,
+        "observed_dates": 246,
+        "preliminarily_eligible": 53100,
+        "paired_strikes": 20790,
+        "chains_with_at_least_five_pairs": 973,
+        "eligible_maturity_counts": {
+          "1-7": 5495,
+          "8-30": 17728,
+          "31-90": 21359,
+          "91-180": 3766,
+          "181+": 4752
+        }
+      },
+      {
+        "year": 2017,
+        "base_rows": 527414,
+        "added_rows": 0,
+        "total_rows": 527414,
+        "observed_dates": 248,
+        "preliminarily_eligible": 54484,
+        "paired_strikes": 20925,
+        "chains_with_at_least_five_pairs": 928,
+        "eligible_maturity_counts": {
+          "1-7": 5347,
+          "8-30": 17930,
+          "31-90": 20895,
+          "91-180": 4405,
+          "181+": 5907
+        }
+      },
+      {
+        "year": 2018,
+        "base_rows": 566450,
+        "added_rows": 0,
+        "total_rows": 566450,
+        "observed_dates": 246,
+        "preliminarily_eligible": 61373,
+        "paired_strikes": 22773,
+        "chains_with_at_least_five_pairs": 910,
+        "eligible_maturity_counts": {
+          "1-7": 6350,
+          "8-30": 20299,
+          "31-90": 24577,
+          "91-180": 4186,
+          "181+": 5961
+        }
+      },
+      {
+        "year": 2019,
+        "base_rows": 770090,
+        "added_rows": 0,
+        "total_rows": 770090,
+        "observed_dates": 244,
+        "preliminarily_eligible": 76611,
+        "paired_strikes": 27758,
+        "chains_with_at_least_five_pairs": 1224,
+        "eligible_maturity_counts": {
+          "1-7": 18221,
+          "8-30": 28872,
+          "31-90": 20732,
+          "91-180": 3815,
+          "181+": 4971
+        }
+      },
+      {
+        "year": 2020,
+        "base_rows": 704326,
+        "added_rows": 27313,
+        "total_rows": 731639,
+        "observed_dates": 250,
+        "preliminarily_eligible": 112905,
+        "paired_strikes": 38804,
+        "chains_with_at_least_five_pairs": 1397,
+        "eligible_maturity_counts": {
+          "1-7": 30179,
+          "8-30": 43722,
+          "31-90": 25672,
+          "91-180": 4703,
+          "181+": 8629
+        }
+      },
+      {
+        "year": 2021,
+        "base_rows": 508500,
+        "added_rows": 2065,
+        "total_rows": 510565,
+        "observed_dates": 247,
+        "preliminarily_eligible": 149119,
+        "paired_strikes": 55365,
+        "chains_with_at_least_five_pairs": 1657,
+        "eligible_maturity_counts": {
+          "1-7": 36142,
+          "8-30": 63786,
+          "31-90": 37426,
+          "91-180": 5043,
+          "181+": 6722
+        }
+      },
+      {
+        "year": 2022,
+        "base_rows": 562041,
+        "added_rows": 0,
+        "total_rows": 562041,
+        "observed_dates": 248,
+        "preliminarily_eligible": 199907,
+        "paired_strikes": 70102,
+        "chains_with_at_least_five_pairs": 1978,
+        "eligible_maturity_counts": {
+          "1-7": 41782,
+          "8-30": 87553,
+          "31-90": 55581,
+          "91-180": 5476,
+          "181+": 9515
+        }
+      },
+      {
+        "year": 2023,
+        "base_rows": 339069,
+        "added_rows": 0,
+        "total_rows": 339069,
+        "observed_dates": 245,
+        "preliminarily_eligible": 169731,
+        "paired_strikes": 61125,
+        "chains_with_at_least_five_pairs": 2028,
+        "eligible_maturity_counts": {
+          "1-7": 33900,
+          "8-30": 76356,
+          "31-90": 45497,
+          "91-180": 4734,
+          "181+": 9244
+        }
+      },
+      {
+        "year": 2024,
+        "base_rows": 394150,
+        "added_rows": 0,
+        "total_rows": 394150,
+        "observed_dates": 246,
+        "preliminarily_eligible": 204812,
+        "paired_strikes": 75677,
+        "chains_with_at_least_five_pairs": 2071,
+        "eligible_maturity_counts": {
+          "1-7": 41858,
+          "8-30": 92348,
+          "31-90": 56965,
+          "91-180": 5163,
+          "181+": 8478
+        }
+      },
+      {
+        "year": 2025,
+        "base_rows": 394283,
+        "added_rows": 0,
+        "total_rows": 394283,
+        "observed_dates": 248,
+        "preliminarily_eligible": 222764,
+        "paired_strikes": 85567,
+        "chains_with_at_least_five_pairs": 2122,
+        "eligible_maturity_counts": {
+          "1-7": 41745,
+          "8-30": 102068,
+          "31-90": 63452,
+          "91-180": 5733,
+          "181+": 9766
+        }
+      }
+    ],
+    "total_rows": 6317955,
+    "recovered_rows": 29378,
+    "preliminarily_eligible": 1410374,
+    "option_dates": 2958,
+    "yahoo_spot_overlap": 2946,
+    "yahoo_spot_only": [
+      "2021-03-30",
+      "2025-02-01"
+    ],
+    "options_only_vs_yahoo": [
+      "2014-01-01",
+      "2014-02-17",
+      "2014-10-23",
+      "2015-01-01",
+      "2015-04-15",
+      "2015-11-11",
+      "2016-01-01",
+      "2016-08-12",
+      "2018-01-01",
+      "2019-01-01",
+      "2019-02-13",
+      "2019-03-29"
+    ],
+    "calendar_reference": "Yahoo Finance ^NSEI, not official exchange calendar"
+  },
+  "futures": {
+    "mirror_commit": "0e793a9aa7c0c6e0925cebfa90305ec9729ad11d",
+    "inventory_dates": 1416,
+    "acquired_dates": 515,
+    "first_inventory_date": "2020-04-13",
+    "last_inventory_date": "2025-12-31",
+    "inventory_bytes": 1108440730,
+    "rejected_chunks": [],
+    "acquired_rows": 1545,
+    "complete_against_inventory": false,
+    "calendar_is_not_official": true,
+    "rights_status": "Candidate mirror, permission and provenance not established by access",
+    "first_acquired": "2020-04-13",
+    "last_acquired": "2025-12-31",
+    "dates_by_year": {
+      "2020": 14,
+      "2021": 4,
+      "2022": 1,
+      "2023": 2,
+      "2024": 246,
+      "2025": 248
+    },
+    "rows_by_schema": {
+      "UDiFF": 1107,
+      "legacy": 438
+    },
+    "duplicate_date_expiry_rows": 0,
+    "records_per_date_histogram": {
+      "3": 515
+    },
+    "positive_volume_rows": 1545,
+    "expiry_day_rows": 24,
+    "non_expiry_mark_eligible_rows": 1521,
+    "non_expiry_mark_eligible_dates": 515,
+    "missing_lot_size_rows": 438,
+    "observed_lot_sizes": [
+      25.0,
+      65.0,
+      75.0
+    ],
+    "nonpositive_open_interest_rows": 0,
+    "actual_expiry_present_rows": 1107,
+    "actual_expiry_differs_rows": 0,
+    "close_settlement_mismatch_rows": 24,
+    "non_expiry_close_settlement_mismatch_rows": 0,
+    "udiff_turnover_units_check_rows": 1107,
+    "udiff_turnover_implied_avg_price_in_ohlc_rows": 1107,
+    "yahoo_spot_reference": {
+      "dates": 1418,
+      "reference_only_vs_inventory": [
+        "2021-03-30",
+        "2025-02-01"
+      ],
+      "inventory_only_vs_reference": []
+    }
+  },
+  "rates": {
+    "start": "2014-01-01",
+    "end": "2025-12-31",
+    "availability_lag_calendar_days": 8,
+    "stale_auction_age_calendar_days": 28,
+    "rate_convention": "Reported annual simple percent converted to continuous decimal ACT/365; primary cutoff auction yield proxy, not a daily secondary market or OIS curve.",
+    "interpolation": "Flat 91d continuously compounded zero <=91d; linear interpolation of log discounts 91/182/364d; missing brackets or >364d return NaN.",
+    "publication_lag_reference": "https://www.mospi.gov.in/sites/default/files/publication_reports/Compendium_of_Datasets_and_Registries_in_India_2024_0.pdf#page=102",
+    "coverage": {
+      "91": {
+        "auctions_in_period": 622,
+        "valid_auctions_in_period": 618,
+        "days": 4383,
+        "nonstale_days": 4382,
+        "stale_days": 1,
+        "max_age_days": 29
+      },
+      "182": {
+        "auctions_in_period": 524,
+        "valid_auctions_in_period": 522,
+        "days": 4383,
+        "nonstale_days": 4375,
+        "stale_days": 8,
+        "max_age_days": 35
+      },
+      "364": {
+        "auctions_in_period": 523,
+        "valid_auctions_in_period": 523,
+        "days": 4383,
+        "nonstale_days": 4375,
+        "stale_days": 8,
+        "max_age_days": 35
+      }
+    },
+    "cross_validation": [
+      {
+        "tenor_days": 91,
+        "table_id": 16009,
+        "official_rows": 59,
+        "matched": 59,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=16009"
+      },
+      {
+        "tenor_days": 91,
+        "table_id": 19204,
+        "official_rows": 56,
+        "matched": 56,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19204"
+      },
+      {
+        "tenor_days": 91,
+        "table_id": 19946,
+        "official_rows": 57,
+        "matched": 57,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19946"
+      },
+      {
+        "tenor_days": 91,
+        "table_id": 23391,
+        "official_rows": 54,
+        "matched": 54,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=23391"
+      },
+      {
+        "tenor_days": 91,
+        "table_id": 24043,
+        "official_rows": 49,
+        "matched": 49,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=24043"
+      },
+      {
+        "tenor_days": 182,
+        "table_id": 16010,
+        "official_rows": 29,
+        "matched": 29,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=16010"
+      },
+      {
+        "tenor_days": 182,
+        "table_id": 19205,
+        "official_rows": 34,
+        "matched": 34,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19205"
+      },
+      {
+        "tenor_days": 182,
+        "table_id": 19947,
+        "official_rows": 34,
+        "matched": 34,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19947"
+      },
+      {
+        "tenor_days": 182,
+        "table_id": 23392,
+        "official_rows": 54,
+        "matched": 54,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=23392"
+      },
+      {
+        "tenor_days": 182,
+        "table_id": 24044,
+        "official_rows": 48,
+        "matched": 48,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=24044"
+      },
+      {
+        "tenor_days": 364,
+        "table_id": 16011,
+        "official_rows": 37,
+        "matched": 37,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=16011"
+      },
+      {
+        "tenor_days": 364,
+        "table_id": 19206,
+        "official_rows": 40,
+        "matched": 40,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19206"
+      },
+      {
+        "tenor_days": 364,
+        "table_id": 19948,
+        "official_rows": 40,
+        "matched": 40,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19948"
+      },
+      {
+        "tenor_days": 364,
+        "table_id": 23393,
+        "official_rows": 55,
+        "matched": 55,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=23393"
+      },
+      {
+        "tenor_days": 364,
+        "table_id": 24045,
+        "official_rows": 48,
+        "matched": 48,
+        "max_absolute_diff_pct": 0.0,
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=24045"
+      }
+    ],
+    "inputs": [
+      {
+        "url": "https://measure.thisindianlife.today/data/rates-tbill-91.json",
+        "file": "data/raw/rates/rates-tbill-91.json",
+        "sha256": "b45716e0cd3f139888e6721eb56c3e4c4cf0f6d56b0823865687a5156c7c2708"
+      },
+      {
+        "url": "https://measure.thisindianlife.today/data/rates-tbill-182.json",
+        "file": "data/raw/rates/rates-tbill-182.json",
+        "sha256": "2bde491461a3553ca46396a47709f87fa750455f75eb7fd3f8e7b4e187e7dde0"
+      },
+      {
+        "url": "https://measure.thisindianlife.today/data/rates-tbill-364.json",
+        "file": "data/raw/rates/rates-tbill-364.json",
+        "sha256": "1575142bbbc59ac75e904cbf2fc9228948582a68094954f6698c13f521208752"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=16009",
+        "file": "data/raw/rates/rbi_handbook_16009.html",
+        "sha256": "41527a13df3c4460faaa66bd6bfc94fe81d9559ab8c990caa501fc3de96147b7"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19204",
+        "file": "data/raw/rates/rbi_handbook_19204.html",
+        "sha256": "98f50a6a3944fb47a443e7a3404f2864c1fe408e7dee1e7bf2d108c85fb8a210"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19946",
+        "file": "data/raw/rates/rbi_handbook_19946.html",
+        "sha256": "b11499f3e64af5339576bf806e01b68ffba6ceab7ad60ff8a1d2305522e39852"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=23391",
+        "file": "data/raw/rates/rbi_handbook_23391.html",
+        "sha256": "8d00d7706d8317a1404214590388abd73b80a6e926794a308b2866010e1f03f1"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=24043",
+        "file": "data/raw/rates/rbi_handbook_24043.html",
+        "sha256": "2a97e2b324cfcd5be0330f0d778e18dee490f2f1af40580cbe2e56ad17212202"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=16010",
+        "file": "data/raw/rates/rbi_handbook_16010.html",
+        "sha256": "76a12e58899919c7e0c4b754d2c5db0cad08ded54082ac0afd642c1e76ae302d"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19205",
+        "file": "data/raw/rates/rbi_handbook_19205.html",
+        "sha256": "9006ea5c4f076aaf83d6ccf57a923c8b8c0f1fe661a5ce0e0313ac392860e2d9"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19947",
+        "file": "data/raw/rates/rbi_handbook_19947.html",
+        "sha256": "c5564634e1aa912fbad2c8e843c916dc59165e70d003aece56ea2c9314b23deb"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=23392",
+        "file": "data/raw/rates/rbi_handbook_23392.html",
+        "sha256": "565edf3b70249bc03486a0fc094336dd2c1a6e87e40938d817b75a10c20b51c9"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=24044",
+        "file": "data/raw/rates/rbi_handbook_24044.html",
+        "sha256": "22fdeab61bc31b0ebf7787621f901e80679e3ea9f9cf28023993934880d5358b"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=16011",
+        "file": "data/raw/rates/rbi_handbook_16011.html",
+        "sha256": "aa00391a32929b73eacf6b3f7fad9f841ad73a2bfbbea2fa803cd314e14b77d6"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19206",
+        "file": "data/raw/rates/rbi_handbook_19206.html",
+        "sha256": "69d02138499d78c12eea87f0736d2648c847b20cff8afa15317f133c9fba6fb1"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=19948",
+        "file": "data/raw/rates/rbi_handbook_19948.html",
+        "sha256": "7981d2c3e2727f72641ac41fa92ee8be639fb550f903d6da43e24cfb7aa2617e"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=23393",
+        "file": "data/raw/rates/rbi_handbook_23393.html",
+        "sha256": "8ebf0313e2d3662ff2ad79575981c86a3cd5e149467200ba8f1a4d15eba108eb"
+      },
+      {
+        "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=24045",
+        "file": "data/raw/rates/rbi_handbook_24045.html",
+        "sha256": "eca0fcc4fb758fb5508613da8b1ecc96b2a2233e9b39cf7541b243dd3961ccb5"
+      }
+    ]
+  },
+  "join": {
+    "candidate": {
+      "dates": 2958,
+      "chains": 31376,
+      "option_rows": 1410374,
+      "paired_strikes": 517622
+    },
+    "spot_reference": {
+      "dates": 2946,
+      "chains": 31290,
+      "option_rows": 1407865,
+      "paired_strikes": 516721
+    },
+    "rate_proxy": {
+      "dates": 2957,
+      "chains": 23059,
+      "option_rows": 1373088,
+      "paired_strikes": 510326
+    },
+    "spot_and_rate": {
+      "dates": 2945,
+      "chains": 22994,
+      "option_rows": 1370631,
+      "paired_strikes": 509430
+    },
+    "five_pair_chains_and_rate": {
+      "dates": 2957,
+      "chains": 16550,
+      "option_rows": 1326306,
+      "paired_strikes": 503734
+    },
+    "hedge_window_candidate": {
+      "dates": 1416,
+      "chains": 18571,
+      "option_rows": 1031735,
+      "paired_strikes": 376808
+    },
+    "hedge_window_any_live_future": {
+      "dates": 515,
+      "chains": 6282,
+      "option_rows": 438944,
+      "paired_strikes": 165267
+    },
+    "hedge_window_exact_expiry_future": {
+      "dates": 515,
+      "chains": 1521,
+      "option_rows": 214968,
+      "paired_strikes": 86035
+    },
+    "hedge_window_live_future_and_rate": {
+      "dates": 514,
+      "chains": 4878,
+      "option_rows": 430071,
+      "paired_strikes": 162832
+    },
+    "rates_status": "lagged auction-yield proxy; bounded to 364 days",
+    "futures_status": {
+      "source_rows": 1545,
+      "source_dates": 515,
+      "live_rows": 1521,
+      "live_dates": 515,
+      "first": "2020-04-13",
+      "last": "2025-12-31"
+    },
+    "annual": {
+      "2014": {
+        "candidate": {
+          "dates": 243,
+          "chains": 1765,
+          "option_rows": 53586,
+          "paired_strikes": 19307
+        },
+        "rate_proxy": {
+          "dates": 243,
+          "chains": 1228,
+          "option_rows": 51193,
+          "paired_strikes": 18885
+        },
+        "any_live_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        },
+        "exact_expiry_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        }
+      },
+      "2015": {
+        "candidate": {
+          "dates": 247,
+          "chains": 1698,
+          "option_rows": 51982,
+          "paired_strikes": 19429
+        },
+        "rate_proxy": {
+          "dates": 247,
+          "chains": 1220,
+          "option_rows": 50148,
+          "paired_strikes": 19087
+        },
+        "any_live_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        },
+        "exact_expiry_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        }
+      },
+      "2016": {
+        "candidate": {
+          "dates": 246,
+          "chains": 1767,
+          "option_rows": 53100,
+          "paired_strikes": 20790
+        },
+        "rate_proxy": {
+          "dates": 246,
+          "chains": 1218,
+          "option_rows": 50727,
+          "paired_strikes": 20315
+        },
+        "any_live_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        },
+        "exact_expiry_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        }
+      },
+      "2017": {
+        "candidate": {
+          "dates": 248,
+          "chains": 1951,
+          "option_rows": 54484,
+          "paired_strikes": 20925
+        },
+        "rate_proxy": {
+          "dates": 248,
+          "chains": 1223,
+          "option_rows": 51734,
+          "paired_strikes": 20389
+        },
+        "any_live_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        },
+        "exact_expiry_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        }
+      },
+      "2018": {
+        "candidate": {
+          "dates": 246,
+          "chains": 2113,
+          "option_rows": 61373,
+          "paired_strikes": 22773
+        },
+        "rate_proxy": {
+          "dates": 246,
+          "chains": 1274,
+          "option_rows": 58643,
+          "paired_strikes": 22510
+        },
+        "any_live_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        },
+        "exact_expiry_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        }
+      },
+      "2019": {
+        "candidate": {
+          "dates": 244,
+          "chains": 2682,
+          "option_rows": 76611,
+          "paired_strikes": 27758
+        },
+        "rate_proxy": {
+          "dates": 244,
+          "chains": 1921,
+          "option_rows": 74097,
+          "paired_strikes": 27413
+        },
+        "any_live_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        },
+        "exact_expiry_future": {
+          "dates": 0,
+          "chains": 0,
+          "option_rows": 0,
+          "paired_strikes": 0
+        }
+      },
+      "2020": {
+        "candidate": {
+          "dates": 250,
+          "chains": 3240,
+          "option_rows": 112905,
+          "paired_strikes": 38804
+        },
+        "rate_proxy": {
+          "dates": 250,
+          "chains": 2406,
+          "option_rows": 108963,
+          "paired_strikes": 38483
+        },
+        "any_live_future": {
+          "dates": 14,
+          "chains": 188,
+          "option_rows": 6766,
+          "paired_strikes": 2411
+        },
+        "exact_expiry_future": {
+          "dates": 14,
+          "chains": 42,
+          "option_rows": 3406,
+          "paired_strikes": 1381
+        }
+      },
+      "2021": {
+        "candidate": {
+          "dates": 247,
+          "chains": 3196,
+          "option_rows": 149119,
+          "paired_strikes": 55365
+        },
+        "rate_proxy": {
+          "dates": 247,
+          "chains": 2583,
+          "option_rows": 146607,
+          "paired_strikes": 54903
+        },
+        "any_live_future": {
+          "dates": 4,
+          "chains": 52,
+          "option_rows": 2389,
+          "paired_strikes": 890
+        },
+        "exact_expiry_future": {
+          "dates": 4,
+          "chains": 12,
+          "option_rows": 1077,
+          "paired_strikes": 449
+        }
+      },
+      "2022": {
+        "candidate": {
+          "dates": 248,
+          "chains": 3809,
+          "option_rows": 199907,
+          "paired_strikes": 70102
+        },
+        "rate_proxy": {
+          "dates": 248,
+          "chains": 2991,
+          "option_rows": 196323,
+          "paired_strikes": 69456
+        },
+        "any_live_future": {
+          "dates": 1,
+          "chains": 13,
+          "option_rows": 720,
+          "paired_strikes": 258
+        },
+        "exact_expiry_future": {
+          "dates": 1,
+          "chains": 3,
+          "option_rows": 293,
+          "paired_strikes": 119
+        }
+      },
+      "2023": {
+        "candidate": {
+          "dates": 245,
+          "chains": 3153,
+          "option_rows": 169731,
+          "paired_strikes": 61125
+        },
+        "rate_proxy": {
+          "dates": 245,
+          "chains": 2341,
+          "option_rows": 165701,
+          "paired_strikes": 60033
+        },
+        "any_live_future": {
+          "dates": 2,
+          "chains": 27,
+          "option_rows": 1493,
+          "paired_strikes": 464
+        },
+        "exact_expiry_future": {
+          "dates": 2,
+          "chains": 6,
+          "option_rows": 601,
+          "paired_strikes": 221
+        }
+      },
+      "2024": {
+        "candidate": {
+          "dates": 246,
+          "chains": 2995,
+          "option_rows": 204812,
+          "paired_strikes": 75677
+        },
+        "rate_proxy": {
+          "dates": 245,
+          "chains": 2302,
+          "option_rows": 200281,
+          "paired_strikes": 74345
+        },
+        "any_live_future": {
+          "dates": 246,
+          "chains": 2995,
+          "option_rows": 204812,
+          "paired_strikes": 75677
+        },
+        "exact_expiry_future": {
+          "dates": 246,
+          "chains": 726,
+          "option_rows": 101736,
+          "paired_strikes": 40510
+        }
+      },
+      "2025": {
+        "candidate": {
+          "dates": 248,
+          "chains": 3007,
+          "option_rows": 222764,
+          "paired_strikes": 85567
+        },
+        "rate_proxy": {
+          "dates": 248,
+          "chains": 2352,
+          "option_rows": 218671,
+          "paired_strikes": 84507
+        },
+        "any_live_future": {
+          "dates": 248,
+          "chains": 3007,
+          "option_rows": 222764,
+          "paired_strikes": 85567
+        },
+        "exact_expiry_future": {
+          "dates": 248,
+          "chains": 732,
+          "option_rows": 107855,
+          "paired_strikes": 43355
+        }
+      }
+    },
+    "limitations": [
+      "EOD source-date joins only; no synchronized bid/ask or execution proof",
+      "Yahoo is a reference spot calendar, not an official calendar",
+      "Counts do not resolve lot sizes, actual expiry in option repackaging, or source rights",
+      "A live future can have a different expiry; hedge basis still requires a rule"
+    ]
+  },
+  "calendar": {
+    "scope": "2014\u20132025; lower-bound observed session universe, not official calendar",
+    "raw_option_dates": 2944,
+    "yahoo_spot_dates": 2948,
+    "raw_options_only_dates": [
+      "2014-01-01",
+      "2014-02-17",
+      "2014-10-23",
+      "2015-01-01",
+      "2015-04-15",
+      "2015-11-11",
+      "2016-01-01",
+      "2016-08-12",
+      "2018-01-01",
+      "2019-01-01",
+      "2019-02-13",
+      "2019-03-29"
+    ],
+    "raw_yahoo_only_dates": [
+      "2020-10-30",
+      "2020-11-02",
+      "2020-11-03",
+      "2020-11-04",
+      "2020-11-05",
+      "2020-11-06",
+      "2020-11-09",
+      "2020-11-10",
+      "2020-11-11",
+      "2020-11-12",
+      "2020-11-13",
+      "2020-11-17",
+      "2020-11-18",
+      "2021-03-30",
+      "2021-11-08",
+      "2025-02-01"
+    ],
+    "secondary_spot_comparisons": {
+      "google_finance": {
+        "url": "https://raw.githubusercontent.com/Gajapathy-Selvaraj/Stock_Market_Datasets_NSE/master/NIFTY_50(INDEX)from2000.csv",
+        "provenance": "Repository README identifies Google Finance via Sheets; no exchange certification",
+        "sha256": "dc1e1dfc99bbe20a85d1f00d8ee2493870dab6ff3a8780f27972bfd09c2a10fa",
+        "date_count": 1740,
+        "first_date": "2014-01-01",
+        "last_date": "2021-01-25",
+        "corroborated_options_only_dates": [
+          "2014-01-01",
+          "2014-02-17",
+          "2014-10-23",
+          "2015-01-01",
+          "2015-04-15",
+          "2016-01-01",
+          "2016-08-12",
+          "2018-01-01",
+          "2019-01-01",
+          "2019-02-13",
+          "2019-03-29"
+        ],
+        "neither_raw_options_nor_yahoo": [
+          "2019-10-27",
+          "2020-02-01"
+        ],
+        "common_spot_dates": 1727,
+        "common_close_matches_within_0_01_index_points": 1726,
+        "max_absolute_close_difference_index_points": 0.0498046875
+      },
+      "investing_candidate": {
+        "url": "https://raw.githubusercontent.com/bhuvancw/nifty50-time-series-analysis/main/Nifty%2050%20Historical%20Data%20-%20Original.csv",
+        "provenance": "GitHub research CSV; original data provider and redistribution rights unverified",
+        "sha256": "100f7ff41d477dbb1e8181af53fa599ee6183ba0159892cdf88236baf4c5d01d",
+        "date_count": 2461,
+        "first_date": "2016-01-27",
+        "last_date": "2025-12-31",
+        "corroborated_options_only_dates": [
+          "2016-08-12",
+          "2018-01-01",
+          "2019-01-01",
+          "2019-02-13",
+          "2019-03-29"
+        ],
+        "neither_raw_options_nor_yahoo": [
+          "2016-10-30",
+          "2019-10-27",
+          "2020-02-01",
+          "2020-11-14",
+          "2023-11-12",
+          "2024-01-20",
+          "2024-03-02",
+          "2024-05-18"
+        ],
+        "common_spot_dates": 2448,
+        "common_close_matches_within_0_01_index_points": 2447,
+        "max_absolute_close_difference_index_points": 0.4496093750003638
+      }
+    },
+    "additional_neither_raw_options_nor_yahoo": [
+      "2016-10-30",
+      "2019-10-27",
+      "2020-02-01",
+      "2020-11-14",
+      "2023-11-12",
+      "2024-01-20",
+      "2024-03-02",
+      "2024-05-18"
+    ],
+    "recovered_gap_zip_dates": [
+      "2020-10-30",
+      "2020-11-02",
+      "2020-11-03",
+      "2020-11-04",
+      "2020-11-05",
+      "2020-11-06",
+      "2020-11-09",
+      "2020-11-10",
+      "2020-11-11",
+      "2020-11-12",
+      "2020-11-13",
+      "2020-11-17",
+      "2020-11-18",
+      "2021-11-08"
+    ],
+    "observed_union_dates": 2968,
+    "covered_by_raw_or_recovered_option_zip": 2958,
+    "coverage_fraction_of_observed_union": 0.9966307277628033,
+    "unresolved_option_dates": [
+      "2016-10-30",
+      "2019-10-27",
+      "2020-02-01",
+      "2020-11-14",
+      "2021-03-30",
+      "2023-11-12",
+      "2024-01-20",
+      "2024-03-02",
+      "2024-05-18",
+      "2025-02-01"
+    ],
+    "unresolved_with_source": {
+      "2016-10-30": "https://nsearchives.nseindia.com/global/content/about_us/annualreport16-17-1.pdf",
+      "2019-10-27": "https://www.steelcitynettrade.com/Circulars/Muhurat%20Trading%20session%20on%20account%20of%20Diwali%202019_1.pdf",
+      "2020-02-01": "https://nsearchives.nseindia.com/content/circulars/FAOP43291.pdf",
+      "2020-11-14": "https://nsearchives.nseindia.com/content/circulars/FAOP46231.pdf",
+      "2021-03-30": "https://indianexpress.com/article/business/market/markets-live-updates-bse-sensex-nse-nifty-50-stocks-shares-global-cues-7251043/",
+      "2023-11-12": "https://nsearchives.nseindia.com/content/circulars/FAOP59126.pdf",
+      "2024-01-20": "https://zerodha.com/marketintel/bulletin/369143/equity-and-fo-markets-open-on-january-20-2024",
+      "2024-03-02": "https://nsearchives.nseindia.com/content/circulars/CMPT60769.pdf",
+      "2024-05-18": "https://nsearchives.nseindia.com/content/circulars/FAOP62001.pdf",
+      "2025-02-01": "https://nsearchives.nseindia.com/content/circulars/FAOP65730.pdf"
+    },
+    "options_only_with_source": {
+      "2014-01-01": "https://www.moneycontrol.com/news/business/markets/sensex-ends-flat1st-day2014-midcap-smallcap-shine-1364953.html",
+      "2014-02-17": "https://www.moneycontrol.com/news/business/markets/live-market-updates-sensex-ends97-pts-bank-nifty-gains-1-mm-soars-3-1154679.html",
+      "2014-10-23": "https://www.business-standard.com/article/reuters/sensex-gains-in-special-trading-session-on-diwali-114102300576_1.html",
+      "2015-01-01": "https://www.business-standard.com/article/news-cm/key-indices-churn-out-tiny-gains-115010100843_1.html",
+      "2015-04-15": "https://www.business-standard.com/amp/article/markets/nifty-ends-seven-day-winning-streak-to-end-at-8-750-115041500583_1.html",
+      "2015-11-11": "https://www.financialexpress.com/market/bse-sensex-nse-nifty-currency-markets-closed-today-and-tomorrow-muhurt-trading-in-evening/164303/",
+      "2016-01-01": "https://www.business-standard.com/article/news-cm/nifty-hits-more-than-eight-week-closing-high-116010100926_1.html",
+      "2016-08-12": "https://indianexpress.com/article/business/market/bse-sensex-sensex-today-markets-today-nse-nifty-nifty-today-markets-stocks-stock-rates-stock-markets-sensex-finish-sensex-gain-market-sentiment-investor-sentiments-2970933/",
+      "2018-01-01": "https://www.business-standard.com/article/reuters/nifty-starts-2018-on-weak-note-sees-worst-day-in-1-month-118010100486_1.html",
+      "2019-01-01": "https://www.business-standard.com/article/reuters/nifty-sensex-start-new-year-on-positive-note-119010100465_1.html",
+      "2019-02-13": "https://www.business-standard.com/article/news-cm/volatile-session-ends-with-losses-nifty-settles-below-10-800-119021300773_1.html",
+      "2019-03-29": "https://www.moneycontrol.com/news/business/markets/closing-bell-nifty-ends-fy19-above-11600-sensex-gains-127-pts-metal-stocks-surge-3722631.html/amp"
+    },
+    "extra_secondary_dates_pending_corroboration": [],
+    "expiry_audit": {
+      "unique_trade_date_expiry_pairs": 50781,
+      "distinct_expiry_label_weekdays": {
+        "2014": {
+          "Monday": 0,
+          "Thursday": 10,
+          "Tuesday": 0,
+          "Wednesday": 2
+        },
+        "2015": {
+          "Monday": 0,
+          "Thursday": 12,
+          "Tuesday": 0,
+          "Wednesday": 0
+        },
+        "2016": {
+          "Monday": 0,
+          "Thursday": 12,
+          "Tuesday": 0,
+          "Wednesday": 0
+        },
+        "2017": {
+          "Monday": 0,
+          "Thursday": 11,
+          "Tuesday": 0,
+          "Wednesday": 1
+        },
+        "2018": {
+          "Monday": 0,
+          "Thursday": 12,
+          "Tuesday": 0,
+          "Wednesday": 1
+        },
+        "2019": {
+          "Monday": 0,
+          "Thursday": 45,
+          "Tuesday": 0,
+          "Wednesday": 2
+        },
+        "2020": {
+          "Monday": 0,
+          "Thursday": 52,
+          "Tuesday": 0,
+          "Wednesday": 1
+        },
+        "2021": {
+          "Monday": 0,
+          "Thursday": 48,
+          "Tuesday": 0,
+          "Wednesday": 4
+        },
+        "2022": {
+          "Monday": 0,
+          "Thursday": 51,
+          "Tuesday": 0,
+          "Wednesday": 1
+        },
+        "2023": {
+          "Monday": 0,
+          "Thursday": 51,
+          "Tuesday": 0,
+          "Wednesday": 3
+        },
+        "2024": {
+          "Monday": 0,
+          "Thursday": 50,
+          "Tuesday": 0,
+          "Wednesday": 2
+        },
+        "2025": {
+          "Monday": 1,
+          "Thursday": 34,
+          "Tuesday": 17,
+          "Wednesday": 3
+        },
+        "2026": {
+          "Monday": 1,
+          "Thursday": 3,
+          "Tuesday": 10,
+          "Wednesday": 0
+        },
+        "2027": {
+          "Monday": 0,
+          "Thursday": 2,
+          "Tuesday": 2,
+          "Wednesday": 0
+        },
+        "2028": {
+          "Monday": 0,
+          "Thursday": 2,
+          "Tuesday": 2,
+          "Wednesday": 0
+        },
+        "2029": {
+          "Monday": 1,
+          "Thursday": 2,
+          "Tuesday": 1,
+          "Wednesday": 0
+        },
+        "2030": {
+          "Monday": 0,
+          "Thursday": 0,
+          "Tuesday": 2,
+          "Wednesday": 0
+        }
+      },
+      "old_2025_expiry_label_observed_range": {
+        "2025-09-25": {
+          "first": "2024-09-27",
+          "last": "2025-07-31"
+        },
+        "2025-12-24": {
+          "first": "2021-01-01",
+          "last": "2025-07-31"
+        }
+      }
+    }
+  }
+}

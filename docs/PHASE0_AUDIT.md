@@ -2,6 +2,8 @@
 
 **Status: candidate panel validated on sampled dates; feasibility gate remains conditional.** 22 December 2026. No pricing model was fitted and no hedge or trading result was measured.
 
+**Update:** [Integrated Phase 0 audit](PHASE0_INTEGRATION.md) records the subsequent 14-date recovery and joined rate/futures coverage. The numbers below are retained as the original pre-recovery audit.
+
 ## Sources and access
 
 - [NSE reports](https://www.nseindia.com/all-reports-derivatives) and [NSE historical research data list](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Data%20list%20under%20NSE%20Data%20Sharing%20Policy%20for%20Research%20and%20Analysis_20250728.pdf): primary references. Direct archive attempts returned HTTP 403/503 or timed out, including on the alternate archive hostname. Full direct historical coverage is not verified.

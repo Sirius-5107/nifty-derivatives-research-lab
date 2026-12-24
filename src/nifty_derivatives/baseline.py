@@ -97,14 +97,11 @@ class Baselines:
         return black76(self.forward,strike,self.maturity,vol,self.discount,kind)
 
 
-def fit_baselines(training_marks,F,T,D,objective_scale=.001):
-    """One snapshot/expiry, external or train-only F. OTM marks only for fitting.
-    ATM nearest valid implied vol; quadratic log-vol calibrated by soft-L1
-    price errors divided by DF, equal contract weight. No test data input.
-    """
+def training_otm(training_marks,F,T,D):
+    """Shared OTM selection and IV exclusions; all models see the same marks."""
     marks=_validate(training_marks)
-    if not np.isfinite([F,T,D,objective_scale]).all() or min(F,T,D,objective_scale)<=0:
-        raise ValueError("Invalid forward, maturity or scale")
+    if not np.isfinite([F,T,D]).all() or min(F,T,D)<=0:
+        raise ValueError("Invalid forward, maturity or discount")
     # One side per strike (ATM CE preferred; PE fallback when CE missing).
     bystrike={}
     for m in marks:
@@ -124,6 +121,17 @@ def fit_baselines(training_marks,F,T,D,objective_scale=.001):
         iv_status[iv.status]=iv_status.get(iv.status,0)+1
         if iv.status=="ok":
             chosen.append((m,iv.volatility))
+    return chosen,len(marks),len(bystrike),missing_otm,tuple(sorted(iv_status.items()))
+
+
+def fit_baselines(training_marks,F,T,D,objective_scale=.001):
+    """One snapshot/expiry, external or train-only F. OTM marks only for fitting.
+    ATM nearest valid implied vol; quadratic log-vol calibrated by soft-L1
+    price errors divided by DF, equal contract weight. No test data input.
+    """
+    if not np.isfinite([F,T,D,objective_scale]).all() or min(F,T,D,objective_scale)<=0:
+        raise ValueError("Invalid forward, maturity or scale")
+    chosen,input_count,strike_count,missing_otm,iv_status=training_otm(training_marks,F,T,D)
     if not chosen:
         raise ValueError("No identifiable training OTM volatility")
     atm,atmvol=min(chosen,key=lambda mi:(abs(np.log(mi[0].strike/F)),mi[0].strike))
@@ -149,7 +157,7 @@ def fit_baselines(training_marks,F,T,D,objective_scale=.001):
         except (ValueError,RuntimeError,FloatingPointError,OverflowError):
             status="optimization_failed"
     return Baselines(F,T,D,float(atmvol),coeff,float(k.min()),float(k.max()),len(K),atm.strike,status,objective_scale,
-                     len(marks),len(bystrike),missing_otm,tuple(sorted(iv_status.items())))
+                     input_count,strike_count,missing_otm,iv_status)
 
 
 def interpolate_total_variance(left,right,target_maturity,log_moneyness,model):

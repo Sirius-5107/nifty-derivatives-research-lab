@@ -1,6 +1,6 @@
 # NIFTY Derivatives Research Lab
 
-**Status: Research in progress · Phase 2 synthetic surface gate passed; empirical-use gate NOT passed · 24 December 2026**
+**Status: Research in progress · Phase 3 synthetic dynamics gate passed; empirical-use gate NOT passed · 24 December 2026**
 
 A reproducible quantitative research project investigating whether arbitrage-aware volatility surfaces and stochastic volatility models improve held-out pricing and cost-adjusted hedging of NIFTY 50 index options. A separate, conditional research stream investigates whether independently estimated pricing residuals have predictive economic value after realistic frictions.
 
@@ -71,3 +71,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 ## Exploratory branch: surface model-risk lab
 
 [Phase 2 extension report](docs/PHASE2_EXTENSIONS.md) expands restricted SSVI with variable-exponent SSVI, globally constrained time-varying skew eSSVI, a HiGHS convex normalized call lattice, alternative PyTorch/DE calibration, Numba audit and synthetic jump/event scenarios. This is intentionally isolated; main stays frozen. [Results](docs/phase2_extensions_results.json), [surface figure](docs/figures/phase2_extensions.png), [density comparison](docs/figures/phase2_extension_density.png). No historical market fit.
+
+## Phase 3: dynamic pricing and hedge model risk
+
+[Dynamic models report](docs/PHASE3_DYNAMICS.md), [synthetic results](docs/phase3_synthetic_results.json), [variance-adjusted hedge follow-up](docs/phase3_hedge_projection.json), [figure](docs/figures/phase3_dynamics.png). Heston, Bates, Dupire local-vol PDE, Monte Carlo simulation and common hedge ledger. 64 tests pass; 400 independent QuantLib price comparisons. Matched-truth pricing recovery but ordinary dynamic deltas underperform Black on synthetic Heston/Bates paths. An oracle variance-adjusted hedge improves synthetic Heston risk, but latent variance is not observable and the frozen-state version lacks robust advantage. No historical NIFTY model results or economic edge claim.

@@ -1,0 +1,270 @@
+{
+  "scope": "Synthetic exploratory after observing ordinary delta; zero carry; same premium/path frequency; diffusion projection not full Bates optimum; oracle variance unavailable in actual data. Seed 617 repeats discovery paths, 1701 separate sample. MSE paired SE sampling uncertainty only.",
+  "results": {
+    "heston": {
+      "617": {
+        "ledger": {
+          "black_initial_iv": {
+            "paths": 1800,
+            "mean_pnl": -0.03444663598524689,
+            "std_pnl": 0.9233757849039614,
+            "rmse": 0.9237617287602196,
+            "p05": -1.5590500176496174,
+            "expected_shortfall_05": -2.2680446090294333,
+            "mean_cost": 0.05118787655332851,
+            "mean_turnover": 255.9393827666425,
+            "gross_mean_pnl": 0.01674124056808161,
+            "gross_rmse": 0.9216158362735242,
+            "self_financing_max_abs_error": 5.695444116327053e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 3.8829560479467076
+          },
+          "heston_ordinary_delta_oracle": {
+            "paths": 1800,
+            "mean_pnl": -0.018999198941461855,
+            "std_pnl": 0.9932715284268469,
+            "rmse": 0.9931773225947608,
+            "p05": -1.7479570125338386,
+            "expected_shortfall_05": -2.2774979597525964,
+            "mean_cost": 0.05231780060420157,
+            "mean_turnover": 261.5890030210078,
+            "gross_mean_pnl": 0.0333186016627397,
+            "gross_rmse": 0.9955800689576427,
+            "self_financing_max_abs_error": 5.939693181744587e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 3.8829560479467076
+          },
+          "heston_diffusion_projection_oracle": {
+            "paths": 1800,
+            "mean_pnl": -0.038611078670552454,
+            "std_pnl": 0.864944321324868,
+            "rmse": 0.8655656343365046,
+            "p05": -1.4942857111763022,
+            "expected_shortfall_05": -2.04666400415211,
+            "mean_cost": 0.0508837415451129,
+            "mean_turnover": 254.41870772556453,
+            "gross_mean_pnl": 0.012272662874560462,
+            "gross_rmse": 0.8628539331187727,
+            "self_financing_max_abs_error": 6.106226635438361e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 3.8829560479467076
+          },
+          "heston_diffusion_projection_frozen": {
+            "paths": 1800,
+            "mean_pnl": -0.046073847170760296,
+            "std_pnl": 0.9139390776358544,
+            "rmse": 0.914846101812805,
+            "p05": -1.5551090853179956,
+            "expected_shortfall_05": -2.2483947380935416,
+            "mean_cost": 0.050635255457759265,
+            "mean_turnover": 253.17627728879634,
+            "gross_mean_pnl": 0.0045614082869989735,
+            "gross_rmse": 0.9092391959615492,
+            "self_financing_max_abs_error": 6.566969190657801e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 3.8829560479467076
+          }
+        },
+        "paired_mse": {
+          "black_minus_heston_diffusion_projection_oracle": {
+            "mean_squared_error_reduction": 0.10413186417771418,
+            "paired_se": 0.016454510933918778,
+            "z": 6.328469110744595
+          },
+          "ordinary_minus_heston_diffusion_projection_oracle": {
+            "mean_squared_error_reduction": 0.23719732677214198,
+            "paired_se": 0.0173930098237884,
+            "z": 13.637508928887481
+          },
+          "black_minus_heston_diffusion_projection_frozen": {
+            "mean_squared_error_reduction": 0.016392341519984446,
+            "paired_se": 0.008637185848236827,
+            "z": 1.8978799122784578
+          },
+          "ordinary_minus_heston_diffusion_projection_frozen": {
+            "mean_squared_error_reduction": 0.1494578041144122,
+            "paired_se": 0.025417919901690043,
+            "z": 5.880017117548424
+          }
+        },
+        "failures": {}
+      },
+      "1701": {
+        "ledger": {
+          "black_initial_iv": {
+            "paths": 1800,
+            "mean_pnl": -0.04291888699646149,
+            "std_pnl": 0.9791075936733591,
+            "rmse": 0.979776059405,
+            "p05": -1.595853221186335,
+            "expected_shortfall_05": -2.5699747871094276,
+            "mean_cost": 0.05190731708406938,
+            "mean_turnover": 259.5365854203469,
+            "gross_mean_pnl": 0.008988430087607876,
+            "gross_rmse": 0.9763096952175269,
+            "self_financing_max_abs_error": 7.805561752505241e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 3.8829560479467076
+          },
+          "heston_ordinary_delta_oracle": {
+            "paths": 1800,
+            "mean_pnl": -0.02806832771005068,
+            "std_pnl": 1.0222160788382415,
+            "rmse": 1.0223174793436312,
+            "p05": -1.7881247475751492,
+            "expected_shortfall_05": -2.4728916127243226,
+            "mean_cost": 0.05289023412566427,
+            "mean_turnover": 264.45117062832134,
+            "gross_mean_pnl": 0.024821906415613586,
+            "gross_rmse": 1.023679578998692,
+            "self_financing_max_abs_error": 6.439293542825908e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 3.8829560479467076
+          },
+          "heston_diffusion_projection_oracle": {
+            "paths": 1800,
+            "mean_pnl": -0.05370230135929505,
+            "std_pnl": 0.9115938010860032,
+            "rmse": 0.9129214242600214,
+            "p05": -1.5548496507201293,
+            "expected_shortfall_05": -2.3115172053062025,
+            "mean_cost": 0.051523290504502925,
+            "mean_turnover": 257.61645252251463,
+            "gross_mean_pnl": -0.0021790108547921246,
+            "gross_rmse": 0.9088107057805641,
+            "self_financing_max_abs_error": 5.540012892879531e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 3.8829560479467076
+          },
+          "heston_diffusion_projection_frozen": {
+            "paths": 1800,
+            "mean_pnl": -0.055171876849236884,
+            "std_pnl": 0.9785176259991941,
+            "rmse": 0.9798003560677008,
+            "p05": -1.6093635781848386,
+            "expected_shortfall_05": -2.5761466003409987,
+            "mean_cost": 0.05134253086938658,
+            "mean_turnover": 256.7126543469329,
+            "gross_mean_pnl": -0.0038293459798503047,
+            "gross_rmse": 0.9729757267646634,
+            "self_financing_max_abs_error": 5.784261958297066e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 3.8829560479467076
+          }
+        },
+        "paired_mse": {
+          "black_minus_heston_diffusion_projection_oracle": {
+            "mean_squared_error_reduction": 0.12653559971024403,
+            "paired_se": 0.02905009765650214,
+            "z": 4.35577192223043
+          },
+          "ordinary_minus_heston_diffusion_projection_oracle": {
+            "mean_squared_error_reduction": 0.21170750169856975,
+            "paired_se": 0.017255159259390796,
+            "z": 12.269229076129907
+          },
+          "black_minus_heston_diffusion_projection_frozen": {
+            "mean_squared_error_reduction": -4.7611167203025495e-05,
+            "paired_se": 0.0094533429867548,
+            "z": -0.0050364370857731615
+          },
+          "ordinary_minus_heston_diffusion_projection_frozen": {
+            "mean_squared_error_reduction": 0.08512429082112274,
+            "paired_se": 0.03326100175454904,
+            "z": 2.5592822323663316
+          }
+        },
+        "failures": {}
+      }
+    },
+    "bates": {
+      "1701": {
+        "ledger": {
+          "black_initial_iv": {
+            "paths": 1800,
+            "mean_pnl": -0.018462612687193868,
+            "std_pnl": 2.3529047288875025,
+            "rmse": 2.352323508039553,
+            "p05": -3.435861873168648,
+            "expected_shortfall_05": -7.985932570835113,
+            "mean_cost": 0.04950760313498316,
+            "mean_turnover": 247.53801567491578,
+            "gross_mean_pnl": 0.0310449904477893,
+            "gross_rmse": 2.354724352356854,
+            "self_financing_max_abs_error": 5.3512749786932545e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 4.5020187529347115
+          },
+          "heston_ordinary_delta_oracle": {
+            "paths": 1800,
+            "mean_pnl": -0.025371262190702012,
+            "std_pnl": 2.598669142447707,
+            "rmse": 2.598071073126195,
+            "p05": -4.017270806772246,
+            "expected_shortfall_05": -8.915733588565281,
+            "mean_cost": 0.05205012717382497,
+            "mean_turnover": 260.25063586912484,
+            "gross_mean_pnl": 0.026678864983122975,
+            "gross_rmse": 2.601250810289318,
+            "self_financing_max_abs_error": 5.639932965095795e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 4.5020187529347115
+          },
+          "heston_diffusion_projection_oracle": {
+            "paths": 1800,
+            "mean_pnl": -0.022820485750773133,
+            "std_pnl": 2.2675647805541095,
+            "rmse": 2.267049674186051,
+            "p05": -3.3305660155629884,
+            "expected_shortfall_05": -7.661250256199456,
+            "mean_cost": 0.04991847571427253,
+            "mean_turnover": 249.59237857136264,
+            "gross_mean_pnl": 0.027097989963499408,
+            "gross_rmse": 2.2677289139260854,
+            "self_financing_max_abs_error": 5.6288307348495437e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 4.5020187529347115
+          },
+          "heston_diffusion_projection_frozen": {
+            "paths": 1800,
+            "mean_pnl": -0.01627009165129951,
+            "std_pnl": 2.2091518351877326,
+            "rmse": 2.208598025948348,
+            "p05": -3.0861681772427105,
+            "expected_shortfall_05": -7.334895685353,
+            "mean_cost": 0.0488975039097199,
+            "mean_turnover": 244.4875195485995,
+            "gross_mean_pnl": 0.0326274122584204,
+            "gross_rmse": 2.209142377194317,
+            "self_financing_max_abs_error": 6.661338147750939e-14,
+            "cost_bps": 2.0,
+            "initial_premium": 4.5020187529347115
+          }
+        },
+        "paired_mse": {
+          "black_minus_heston_diffusion_projection_oracle": {
+            "mean_squared_error_reduction": 0.3939116612484281,
+            "paired_se": 0.0911898701667922,
+            "z": 4.319686611330162
+          },
+          "ordinary_minus_heston_diffusion_projection_oracle": {
+            "mean_squared_error_reduction": 1.6104590757880188,
+            "paired_se": 0.169208053185465,
+            "z": 9.517626646427
+          },
+          "black_minus_heston_diffusion_projection_frozen": {
+            "mean_squared_error_reduction": 0.6555206462525682,
+            "paired_se": 0.09299857486167962,
+            "z": 7.048717114510082
+          },
+          "ordinary_minus_heston_diffusion_projection_frozen": {
+            "mean_squared_error_reduction": 1.8720680607921591,
+            "paired_se": 0.2134252663912228,
+            "z": 8.771539061174384
+          }
+        },
+        "failures": {}
+      }
+    }
+  }
+}

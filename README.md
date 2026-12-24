@@ -67,3 +67,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 - src/nifty_derivatives/, scripts/ and tests/ — implemented modules and tests; no redistributed market data.
 
 **Next:** Phase 0 — finish source permissions, official calendar, hedge futures and contract metadata checks; freeze the evaluation protocol before fitting a model.
+
+## Exploratory branch: surface model-risk lab
+
+[Phase 2 extension report](docs/PHASE2_EXTENSIONS.md) expands restricted SSVI with variable-exponent SSVI, globally constrained time-varying skew eSSVI, a HiGHS convex normalized call lattice, alternative PyTorch/DE calibration, Numba audit and synthetic jump/event scenarios. This is intentionally isolated; main stays frozen. [Results](docs/phase2_extensions_results.json), [surface figure](docs/figures/phase2_extensions.png), [density comparison](docs/figures/phase2_extension_density.png). No historical market fit.

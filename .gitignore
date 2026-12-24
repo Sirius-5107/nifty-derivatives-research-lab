@@ -14,3 +14,4 @@ __pycache__/
 /data/external/
 /outputs/
 /phase0_samples/
+.phase1_deps/

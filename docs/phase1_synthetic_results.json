@@ -1,0 +1,505 @@
+{
+  "data": "SYNTHETIC ONLY. Fixed synthetic parameters; no historical calibration or trading.",
+  "numerical": {
+    "quantlib_version": "1.44.1",
+    "quantlib_comparisons": 2700,
+    "max_abs_price_difference": 2.4556356947869062e-11,
+    "max_scaled_price_difference": 9.18499599810284e-16,
+    "independent_quadrature_comparisons": 108,
+    "max_quadrature_abs_price_difference": 1.8189894035458565e-11,
+    "iv_roundtrip_status_counts": {
+      "lower_bound_unidentifiable": 960,
+      "ok": 1740
+    },
+    "well_conditioned_iv_count": 1572,
+    "max_well_conditioned_iv_error_decimal": 1.6536993996396632e-11,
+    "max_iv_repricing_error_points": 2.2282620193436742e-10
+  },
+  "scenarios": {
+    "flat": {
+      "world": "flat",
+      "true_forward": 25000.0,
+      "training_forward": {
+        "forward": 25000.0,
+        "matched_strikes": 33,
+        "median_absolute_deviation": 0.0
+      },
+      "fit": {
+        "forward": 25000.0,
+        "maturity": 0.2465753424657534,
+        "discount": 0.9853143806626516,
+        "atm_vol": 0.21999999999999253,
+        "log_vol_coefficients": [
+          -1.5141277326298095,
+          0.0,
+          0.0
+        ],
+        "k_min": -0.2744368457017603,
+        "k_max": 0.2151113796169455,
+        "training_count": 33,
+        "atm_strike": 25000.0,
+        "fit_status": "ok",
+        "objective_scale": 0.001,
+        "input_mark_count": 66,
+        "training_strike_count": 33,
+        "excluded_missing_otm": 0,
+        "iv_status_counts": [
+          [
+            "ok",
+            33
+          ]
+        ]
+      },
+      "training_marks": 66,
+      "test_marks": 32,
+      "common_support_test_marks": 32,
+      "excluded_outside_support": 0,
+      "scores": {
+        "atm": {
+          "observed_target": {
+            "n": 32,
+            "mae_points": 2.0077994822287337e-11,
+            "rmse_points": 2.2828637976949975e-11,
+            "median_abs_error_points": 2.2538415578310378e-11
+          },
+          "latent_clean_target": {
+            "n": 32,
+            "mae_points": 2.0077994822287337e-11,
+            "rmse_points": 2.2828637976949975e-11,
+            "median_abs_error_points": 2.2538415578310378e-11
+          }
+        },
+        "quadratic": {
+          "observed_target": {
+            "n": 32,
+            "mae_points": 2.0077994822287337e-11,
+            "rmse_points": 2.2828637976949975e-11,
+            "median_abs_error_points": 2.2538415578310378e-11
+          },
+          "latent_clean_target": {
+            "n": 32,
+            "mae_points": 2.0077994822287337e-11,
+            "rmse_points": 2.2828637976949975e-11,
+            "median_abs_error_points": 2.2538415578310378e-11
+          }
+        }
+      },
+      "shape_checks": {
+        "atm": {
+          "CE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          },
+          "PE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          }
+        },
+        "quadratic": {
+          "CE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          },
+          "PE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          }
+        }
+      }
+    },
+    "quadratic": {
+      "world": "quadratic",
+      "true_forward": 25000.0,
+      "training_forward": {
+        "forward": 25000.0,
+        "matched_strikes": 33,
+        "median_absolute_deviation": 0.0
+      },
+      "fit": {
+        "forward": 25000.0,
+        "maturity": 0.2465753424657534,
+        "discount": 0.9853143806626516,
+        "atm_vol": 0.21999999999999253,
+        "log_vol_coefficients": [
+          -1.5141277326677,
+          -0.6499999997607078,
+          0.9000000048236854
+        ],
+        "k_min": -0.2744368457017603,
+        "k_max": 0.2151113796169455,
+        "training_count": 33,
+        "atm_strike": 25000.0,
+        "fit_status": "ok",
+        "objective_scale": 0.001,
+        "input_mark_count": 66,
+        "training_strike_count": 33,
+        "excluded_missing_otm": 0,
+        "iv_status_counts": [
+          [
+            "ok",
+            33
+          ]
+        ]
+      },
+      "training_marks": 66,
+      "test_marks": 32,
+      "common_support_test_marks": 32,
+      "excluded_outside_support": 0,
+      "scores": {
+        "atm": {
+          "observed_target": {
+            "n": 32,
+            "mae_points": 33.216081171507525,
+            "rmse_points": 35.850387058685804,
+            "median_abs_error_points": 34.819263140170136
+          },
+          "latent_clean_target": {
+            "n": 32,
+            "mae_points": 33.216081171507525,
+            "rmse_points": 35.850387058685804,
+            "median_abs_error_points": 34.819263140170136
+          }
+        },
+        "quadratic": {
+          "observed_target": {
+            "n": 32,
+            "mae_points": 2.83293977165755e-08,
+            "rmse_points": 3.131582467934515e-08,
+            "median_abs_error_points": 3.307231111193687e-08
+          },
+          "latent_clean_target": {
+            "n": 32,
+            "mae_points": 2.83293977165755e-08,
+            "rmse_points": 3.131582467934515e-08,
+            "median_abs_error_points": 3.307231111193687e-08
+          }
+        }
+      },
+      "shape_checks": {
+        "atm": {
+          "CE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          },
+          "PE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          }
+        },
+        "quadratic": {
+          "CE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          },
+          "PE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          }
+        }
+      }
+    },
+    "mixture": {
+      "world": "mixture",
+      "true_forward": 25000.0,
+      "training_forward": {
+        "forward": 25000.0,
+        "matched_strikes": 33,
+        "median_absolute_deviation": 0.0
+      },
+      "fit": {
+        "forward": 25000.0,
+        "maturity": 0.2465753424657534,
+        "discount": 0.9853143806626516,
+        "atm_vol": 0.2566548436713296,
+        "log_vol_coefficients": [
+          -1.3540606535718873,
+          0.8161723855040248,
+          2.1524369770365746
+        ],
+        "k_min": -0.2744368457017603,
+        "k_max": 0.2151113796169455,
+        "training_count": 33,
+        "atm_strike": 25000.0,
+        "fit_status": "ok",
+        "objective_scale": 0.001,
+        "input_mark_count": 66,
+        "training_strike_count": 33,
+        "excluded_missing_otm": 0,
+        "iv_status_counts": [
+          [
+            "ok",
+            33
+          ]
+        ]
+      },
+      "training_marks": 66,
+      "test_marks": 32,
+      "common_support_test_marks": 32,
+      "excluded_outside_support": 0,
+      "scores": {
+        "atm": {
+          "observed_target": {
+            "n": 32,
+            "mae_points": 67.3239672783748,
+            "rmse_points": 87.14376543184251,
+            "median_abs_error_points": 46.42303087491831
+          },
+          "latent_clean_target": {
+            "n": 32,
+            "mae_points": 67.3239672783748,
+            "rmse_points": 87.14376543184251,
+            "median_abs_error_points": 46.42303087491831
+          }
+        },
+        "quadratic": {
+          "observed_target": {
+            "n": 32,
+            "mae_points": 7.708710051743753,
+            "rmse_points": 8.599927376607617,
+            "median_abs_error_points": 8.544284140788932
+          },
+          "latent_clean_target": {
+            "n": 32,
+            "mae_points": 7.708710051743753,
+            "rmse_points": 8.599927376607617,
+            "median_abs_error_points": 8.544284140788932
+          }
+        }
+      },
+      "shape_checks": {
+        "atm": {
+          "CE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          },
+          "PE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          }
+        },
+        "quadratic": {
+          "CE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          },
+          "PE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          }
+        }
+      }
+    },
+    "noisy_mixture": {
+      "world": "noisy_mixture",
+      "true_forward": 25000.0,
+      "training_forward": {
+        "forward": 25000.419101493004,
+        "matched_strikes": 33,
+        "median_absolute_deviation": 3.882196538263088
+      },
+      "fit": {
+        "forward": 25000.419101493004,
+        "maturity": 0.2465753424657534,
+        "discount": 0.9853143806626516,
+        "atm_vol": 0.25605984578726104,
+        "log_vol_coefficients": [
+          -1.3540423752710937,
+          0.8143253563788212,
+          2.165632773620747
+        ],
+        "k_min": -0.2744536096209652,
+        "k_max": 0.2150946156977406,
+        "training_count": 33,
+        "atm_strike": 25000.0,
+        "fit_status": "ok",
+        "objective_scale": 0.001,
+        "input_mark_count": 66,
+        "training_strike_count": 33,
+        "excluded_missing_otm": 0,
+        "iv_status_counts": [
+          [
+            "ok",
+            33
+          ]
+        ]
+      },
+      "training_marks": 66,
+      "test_marks": 32,
+      "common_support_test_marks": 32,
+      "excluded_outside_support": 0,
+      "scores": {
+        "atm": {
+          "observed_target": {
+            "n": 32,
+            "mae_points": 66.31096413267556,
+            "rmse_points": 87.32863531677474,
+            "median_abs_error_points": 44.01438369365516
+          },
+          "latent_clean_target": {
+            "n": 32,
+            "mae_points": 67.69348496634754,
+            "rmse_points": 88.0717163183513,
+            "median_abs_error_points": 44.52648605863584
+          }
+        },
+        "quadratic": {
+          "observed_target": {
+            "n": 32,
+            "mae_points": 8.659974977891984,
+            "rmse_points": 10.25815030908078,
+            "median_abs_error_points": 8.243380074803824
+          },
+          "latent_clean_target": {
+            "n": 32,
+            "mae_points": 7.656611674360735,
+            "rmse_points": 8.568454121351946,
+            "median_abs_error_points": 8.449478996066091
+          }
+        }
+      },
+      "shape_checks": {
+        "atm": {
+          "CE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          },
+          "PE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          }
+        },
+        "quadratic": {
+          "CE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          },
+          "PE": {
+            "bound_violations": 0,
+            "monotonic_violations": 0,
+            "vertical_spread_violations": 0,
+            "convexity_violations": 0,
+            "price_count": 501,
+            "adjacent_count": 500,
+            "triple_count": 499
+          }
+        }
+      }
+    }
+  },
+  "unconstrained_curve_counterexample": {
+    "definition": "Synthetic positive log-vol curve sigma=0.2 exp(10 ln(K/F)^2), F=100, T=0.5, D=0.97, K=50..150",
+    "call_shape": {
+      "bound_violations": 0,
+      "monotonic_violations": 156,
+      "vertical_spread_violations": 143,
+      "convexity_violations": 44,
+      "price_count": 501,
+      "adjacent_count": 500,
+      "triple_count": 499
+    }
+  },
+  "whole_expiry_holdout": {
+    "training_maturities_years": [
+      0.25,
+      0.75
+    ],
+    "held_out_maturity_years": 0.5,
+    "target_forward": "externally supplied synthetic, not inferred from held-out marks",
+    "truth": "linear total variance on the bracket, exact recovery expected",
+    "scores": {
+      "atm": {
+        "n": 8,
+        "mae_points": 4.418154730956303e-11,
+        "rmse_points": 4.436484091108464e-11,
+        "median_abs_error_points": 4.263256414560601e-11
+      },
+      "quadratic": {
+        "n": 8,
+        "mae_points": 4.418154730956303e-11,
+        "rmse_points": 4.436484091108464e-11,
+        "median_abs_error_points": 4.263256414560601e-11
+      }
+    }
+  },
+  "numerical_acceptance": {
+    "scaled_QuantLib_error_le_1e-10": true,
+    "quadrature_error_points_le_1e-7": true,
+    "well_conditioned_IV_error_le_1e-6": true,
+    "IV_repricing_error_points_le_1e-7": true
+  }
+}

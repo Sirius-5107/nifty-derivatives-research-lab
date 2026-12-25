@@ -10,6 +10,7 @@ requires-python = ">=3.11"
 dependencies = ["numpy==2.3.5", "scipy==1.16.3"]
 
 [project.optional-dependencies]
+market = ["pandas==2.3.3", "pyarrow==23.0.0"]
 oracle = ["QuantLib==1.44.1", "matplotlib==3.10.7"]
 exploratory = ["torch>=2.0", "numba>=0.61", "matplotlib==3.10.7"]
 

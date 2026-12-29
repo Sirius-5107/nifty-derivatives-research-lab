@@ -1,6 +1,6 @@
 # NIFTY Derivatives Research Lab
 
-**Status: Research in progress - Phase 4 exploratory evaluation and hedge-accounting code; historical results private; source-use rights unconfirmed - 25 December 2026**
+**Status: Research in progress - Phase 5 matched hedge study implemented; historical hedge results pending verified data and metadata - 25 December 2026**
 
 A reproducible quantitative research project investigating whether arbitrage-aware volatility surfaces and stochastic volatility models improve held-out pricing and cost-adjusted hedging of NIFTY 50 index options. A separate, conditional research stream investigates whether independently estimated pricing residuals have predictive economic value after realistic frictions.
 
@@ -79,3 +79,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 ## Phase 4: empirical evaluation and hedge accounting
 
 [Methods and reproduction](docs/PHASE4_METHODS.md). Daily chain adapters, grouped strike/expiry holdouts, prior-session conditional repricing, causal physical-variance forecasts, paired time-block inference and an explicit next-session futures cash ledger. Private exploratory market outputs are intentionally not tracked. No real-market hedge P&L, executable returns or economic edge established.
+
+## Phase 5: matched hedging study
+
+[Methods and reproduction](docs/PHASE5_METHODS.md), [dated contract metadata](docs/PHASE5_CONTRACT_METADATA.md), [economic research roadmap](docs/PHASE5_EDGE_ROADMAP.md). Model-specific futures delta conventions, deterministic pre-expiry cohort, explicit multiplier evidence, paired cost and risk accounting, holdout firewall, and a synthetic end-to-end integration run. Historical hedge performance remains pending source-use confirmation and exact-contract metadata; executable outcomes further require credible quote and cost data.

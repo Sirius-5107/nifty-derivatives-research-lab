@@ -83,3 +83,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 ## Phase 5: matched hedging study
 
 [Methods and reproduction](docs/PHASE5_METHODS.md), [dated contract metadata](docs/PHASE5_CONTRACT_METADATA.md), [economic research roadmap](docs/PHASE5_EDGE_ROADMAP.md). Model-specific futures delta conventions, deterministic pre-expiry cohort, explicit multiplier evidence, paired cost and risk accounting, holdout firewall, and a synthetic end-to-end integration run. Historical hedge performance remains pending source-use confirmation and exact-contract metadata; executable outcomes further require credible quote and cost data.
+
+## Phase 6: predictive information
+
+[Protocol](docs/PHASE6_PROTOCOL.md). Independent weekly variance, held-strike residual and constant-maturity skew/term forecasts, development-only calibration, comparable decision calendar and paired inference. Private exploratory results are not public; no trading performance is claimed. Portfolio combination is a later experiment contingent on individual strategy feasibility and risk accounting.

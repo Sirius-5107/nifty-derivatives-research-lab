@@ -87,3 +87,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 ## Phase 6: predictive information
 
 [Protocol](docs/PHASE6_PROTOCOL.md). Independent weekly variance, held-strike residual and constant-maturity skew/term forecasts, development-only calibration, comparable decision calendar and paired inference. Private exploratory results are not public; no trading performance is claimed. Portfolio combination is a later experiment contingent on individual strategy feasibility and risk accounting.
+
+## Phase 7: economic feasibility and multi-leg strategy infrastructure
+
+[Methods and reproduction](docs/PHASE7_METHODS.md). Shared option/futures portfolio ledger, lag-trained minimum-variance hedge correction, fixed wing-capped variance, residual butterfly, skew and term packages with matched controls and cost scenarios. Synthetic accounting validated; private predictive feature screens remain non-trading evidence. No empirical strategy P&L, executable alpha or portfolio stacking result is claimed.

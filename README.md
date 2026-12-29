@@ -99,3 +99,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 ## Phase 9A: historical cost and execution feasibility
 
 [Methods and reproduction](docs/PHASE9_METHODS.md), [historical charges](docs/PHASE9_COSTS.md), [contract and calendar evidence](docs/PHASE9_METADATA.md), [origin-only signals](docs/PHASE9_SIGNALS.md). Dated fees, explicit capital/margin and friction sensitivity, independent controls and exact-contract evidence gates. A public-notice-derived candidate calendar is available for review, not an exchange-certified input. Offline synthetic integration passed; no historical strategy profitability claimed. Data access and exact metadata remain conditional.
+
+## Phase 10: exploration beyond daily options
+
+[Hypothesis catalog](docs/PHASE10_HYPOTHESIS_CATALOG.md) and [methods](docs/PHASE10_METHODS.md). A separate public research minute-bar archive (2017–20, CC0 at the record, checksums verified) enables intraday mark diagnostics. Broader futures, volatility-surface and delayed-residual screens completed; no robust incremental edge established. Multi-leg day/night option evaluation is coded but the actual run and new regression validation remain incomplete because of blocked unexpected telemetry. No 2025 access, no execution or confirmed return claim.

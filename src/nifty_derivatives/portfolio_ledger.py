@@ -12,6 +12,7 @@ from typing import Mapping
 from types import MappingProxyType
 
 from .futures_ledger import LedgerCosts, Funding, Trade, _integer, _positive_integer
+from .historical_costs import HistoricalCosts
 
 
 @dataclass(frozen=True)
@@ -118,7 +119,7 @@ class PortfolioResult:
 
 
 def portfolio_episode(sessions, decisions, *, mark_proxy: str,
-                      costs: LedgerCosts = LedgerCosts(), funding: Funding = Funding(),
+                      costs: LedgerCosts | HistoricalCosts = LedgerCosts(), funding: Funding = Funding(),
                       initial_cash: float = 0.) -> PortfolioResult:
     """Account for full target books with lagged decisions and forced terminal exit.
 
@@ -136,8 +137,8 @@ def portfolio_episode(sessions, decisions, *, mark_proxy: str,
     sessions, decisions = tuple(sessions), tuple(decisions)
     if len(sessions) < 3 or len(decisions) != len(sessions) - 2:
         raise ValueError("Require first observation, at least one execution, terminal liquidation; one target per interior execution")
-    if not isinstance(costs, LedgerCosts) or not isinstance(funding, Funding):
-        raise ValueError("Explicit LedgerCosts/Funding scenario objects required")
+    if not isinstance(costs, (LedgerCosts, HistoricalCosts)) or not isinstance(funding, Funding):
+        raise ValueError("Explicit LedgerCosts/HistoricalCosts and Funding objects required")
     known = {}
     for i, session in enumerate(sessions):
         if not isinstance(session, PortfolioSession):
@@ -188,7 +189,7 @@ def portfolio_episode(sessions, decisions, *, mark_proxy: str,
             mark = session.marks[key]
             if mark.instrument == "option":
                 premium -= change * mark.lot_size * mark.price
-            fee, slippage, turnover = costs.quote(mark.instrument, change, mark.lot_size, mark.price)
+            fee, slippage, turnover = costs.quote_trade(session.day, mark.instrument, change, mark.lot_size, mark.price)
             fees += fee
             slip += slippage
             trades.append(Trade(session.day, mark.instrument, key, change, mark.price,

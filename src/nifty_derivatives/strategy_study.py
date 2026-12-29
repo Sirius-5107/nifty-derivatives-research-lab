@@ -3,13 +3,26 @@ from dataclasses import asdict
 from math import isfinite
 from statistics import mean
 from .strategy_packages import select_package, fixed_direction, run_package
+from .historical_costs import HistoricalCosts
+
+def _components(cost,trades):
+    if not isinstance(cost,HistoricalCosts): return None
+    names=("brokerage","stt","stamp_duty","exchange","sebi","ipft","gst")
+    totals=dict.fromkeys(names,0.)
+    for t in trades:
+        b=cost.breakdown(t.day,t.instrument,t.lots,t.lot_size,t.mark)
+        for k in names: totals[k]+=getattr(b,k)
+    return totals
 
 def run_study(calendar,snapshots,signals,*,cost_scenarios,mark_proxy,
-              funding,initial_cash,short_margin_fraction):
+              funding,initial_cash,short_margin_fraction, families=("variance","residual","skew","term")):
     """signals: mapping origin date -> origin-only dict of signed forecasts.
     residual_contract is (actual expiry,strike,side). All six sessions required.
     No-trade slots are preserved; paired summary on common successful support.
     """
+    families=tuple(families)
+    if not families or len(set(families))!=len(families) or not set(families)<={"variance","residual","skew","term"}:
+        raise ValueError("Unknown or repeated strategy family")
     calendar=tuple(calendar)
     if len(set(calendar))!=len(calendar) or tuple(sorted(calendar))!=calendar:
         raise ValueError("Calendar must be strictly increasing")
@@ -23,7 +36,7 @@ def run_study(calendar,snapshots,signals,*,cost_scenarios,mark_proxy,
             skipped.append(dict(date=str(calendar[i]),reason="overlap"));continue
         accepted.append(i)
         day=calendar[i]; dates=calendar[i:i+6]
-        for family in ("variance","residual","skew","term"):
+        for family in families:
             sig=signals.get(day,{})
             try:
                 direction=fixed_direction(float(sig[family]),family)
@@ -52,12 +65,15 @@ def run_study(calendar,snapshots,signals,*,cost_scenarios,mark_proxy,
                                 peak=max(peak,v);dd=max(dd,peak-v)
                             rows.append(dict(**key,status="ok",traded=bool(legs),net=r.net_pnl,
                                              gross=r.gross_pnl,fees=r.fees,slippage=r.slippage,
+                                             option_pnl=r.option_pnl,futures_pnl=r.future_pnl,funding_pnl=r.funding_pnl,
+                                             option_turnover=r.option_turnover,futures_turnover=r.futures_turnover,
                                              margin=r.peak_margin,min_free_cash=r.min_free_cash,
-                                             drawdown=dd,turnover=r.turnover,reconciliation=r.reconciliation_error))
+                                             drawdown=dd,turnover=r.turnover,reconciliation=r.reconciliation_error,
+                                             fee_components=_components(cost,r.trades)))
                         except (ValueError,ArithmeticError) as e:
                             rows.append(dict(**key,status="path_failed",reason=str(e)))
     summary=[]
-    for family in ("variance","residual","skew","term"):
+    for family in families:
         for cost in cost_scenarios:
             for hedged in (False,True):
                 x=[r for r in rows if r["family"]==family and r.get("cost")==cost and r["status"]=="ok"
@@ -76,4 +92,3 @@ def run_study(calendar,snapshots,signals,*,cost_scenarios,mark_proxy,
     return dict(mark_proxy=mark_proxy,planned_origins=len(origins),scheduled_origins=len(accepted),skipped_origins=skipped,rows=rows,summary=summary,
                 capital_assumption=initial_cash,short_margin_fraction=short_margin_fraction,
                 caveat="Independent episode mark sensitivities, not compounded portfolio returns or executed fills.")
-

@@ -98,6 +98,10 @@ class LedgerCosts:
         slip = turnover * getattr(self, instrument + "_slippage_bps") / 1e4
         return fee, slip, turnover
 
+    def quote_trade(self, day, instrument, lots, lot_size, mark):
+        # Uniform dated interface; this legacy scenario is date-invariant.
+        return self.quote(instrument, lots, lot_size, mark)
+
 
 @dataclass(frozen=True)
 class Funding:

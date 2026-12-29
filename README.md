@@ -95,3 +95,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 ## Phase 8: broader hypotheses and execution feasibility
 
 [Methods](docs/PHASE8_METHODS.md) and [order-flow/dispersion methods](docs/PHASE8_FLOW_DISPERSION.md). Delayed residual and other cached-feature diagnostics (private), quote arbitrage/event variance/flow/dispersion synthetic tests, and four-sleeve shared accounting comparison. Source-only offline regression suite. Real market strategy P&L remains untested; no edge or executable fill is asserted.
+
+## Phase 9A: historical cost and execution feasibility
+
+[Methods and reproduction](docs/PHASE9_METHODS.md), [historical charges](docs/PHASE9_COSTS.md), [contract and calendar evidence](docs/PHASE9_METADATA.md), [origin-only signals](docs/PHASE9_SIGNALS.md). Dated fees, explicit capital/margin and friction sensitivity, independent controls and exact-contract evidence gates. A public-notice-derived candidate calendar is available for review, not an exchange-certified input. Offline synthetic integration passed; no historical strategy profitability claimed. Data access and exact metadata remain conditional.

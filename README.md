@@ -91,3 +91,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 ## Phase 7: economic feasibility and multi-leg strategy infrastructure
 
 [Methods and reproduction](docs/PHASE7_METHODS.md). Shared option/futures portfolio ledger, lag-trained minimum-variance hedge correction, fixed wing-capped variance, residual butterfly, skew and term packages with matched controls and cost scenarios. Synthetic accounting validated; private predictive feature screens remain non-trading evidence. No empirical strategy P&L, executable alpha or portfolio stacking result is claimed.
+
+## Phase 8: broader hypotheses and execution feasibility
+
+[Methods](docs/PHASE8_METHODS.md) and [order-flow/dispersion methods](docs/PHASE8_FLOW_DISPERSION.md). Delayed residual and other cached-feature diagnostics (private), quote arbitrage/event variance/flow/dispersion synthetic tests, and four-sleeve shared accounting comparison. Source-only offline regression suite. Real market strategy P&L remains untested; no edge or executable fill is asserted.

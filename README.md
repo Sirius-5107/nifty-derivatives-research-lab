@@ -1,6 +1,6 @@
 # NIFTY Derivatives Research Lab
 
-**Status: Research in progress - Phase 5 matched hedge study implemented; historical hedge results pending verified data and metadata - 25 December 2026**
+**Status: Strategy-discovery study concluded — no validated net options alpha; modelling and research infrastructure retained. 29 December 2026.**
 
 A reproducible quantitative research project investigating whether arbitrage-aware volatility surfaces and stochastic volatility models improve held-out pricing and cost-adjusted hedging of NIFTY 50 index options. A separate, conditional research stream investigates whether independently estimated pricing residuals have predictive economic value after realistic frictions.
 
@@ -10,7 +10,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 
 **30-second explanation:** An option is a contract that pays based on where NIFTY finishes. Its price reflects uncertainty and demand for risk protection. We estimate that price using a simple Black benchmark, an arbitrage-constrained volatility surface and a stochastic volatility model. We test contracts and dates the models did not see, and simulate how well the models hedge the risk of real options after costs. Only if the data support a tradeable hypothesis do we investigate net risk-adjusted P&L.
 
-**Scope approved:** NIFTY 50 European index options first; daily historical data first; expand to timestamped intraday quotes, Bank NIFTY, exotics or deep hedging only when justified. Public GitHub portfolio repository, marked research-in-progress. A candidate 2014–2025 daily option panel has been audited; no performance has been measured. See the Phase 0 report for provenance and remaining checks.
+**Scope approved:** NIFTY 50 European index options first; daily historical data first; expand to timestamped intraday quotes, Bank NIFTY, exotics or deep hedging only when justified. Public GitHub portfolio repository, now closed as a research study. A candidate 2014–2025 daily option panel has been audited; no performance has been measured. See the Phase 0 report for provenance and remaining checks.
 
 ## Questions, in priority order
 
@@ -66,7 +66,7 @@ Indian index option pricing is not unexplored. Published work already compares B
 
 - src/nifty_derivatives/, scripts/ and tests/ — implemented modules and tests; no redistributed market data.
 
-**Next:** Phase 0 — finish source permissions, official calendar, hedge futures and contract metadata checks; freeze the evaluation protocol before fitting a model.
+**Final decision:** [Research closeout](docs/FINAL_RESEARCH_CLOSEOUT.md) and [release freeze / reproduction](docs/RESEARCH_FREEZE.md). Active exploration ended after the US replication; no further strategy search planned.
 
 ## Exploratory branch: surface model-risk lab
 
@@ -102,4 +102,8 @@ Indian index option pricing is not unexplored. Published work already compares B
 
 ## Phase 10: exploration beyond daily options
 
-[Hypothesis catalog](docs/PHASE10_HYPOTHESIS_CATALOG.md) and [methods](docs/PHASE10_METHODS.md). A separate public research minute-bar archive (2017–20, CC0 at the record, checksums verified) enables intraday mark diagnostics. Broader futures, volatility-surface and delayed-residual screens completed; no robust incremental edge established. Multi-leg day/night option evaluation is coded but the actual run and new regression validation remain incomplete because of blocked unexpected telemetry. No 2025 access, no execution or confirmed return claim.
+[Hypothesis catalog](docs/PHASE10_HYPOTHESIS_CATALOG.md) and [methods](docs/PHASE10_METHODS.md). A separate public research minute-bar archive (2017–20, CC0 at the record, checksums verified) enables intraday mark diagnostics. Broader futures, volatility-surface and delayed-residual screens completed; no robust incremental edge established. Multi-leg day/night option mark evaluation subsequently completed in the user-local environment; no candidate passed all simultaneous control comparisons. New regression validation remains incomplete. No 2025 access, no execution or confirmed return claim.
+
+## Phase 11: final cross-market replication
+
+[Protocol](docs/PHASE11_CROSS_MARKET_PROTOCOL.md) and [final research closeout](docs/FINAL_RESEARCH_CLOSEOUT.md). SPY and QQQ fixed candidate replication completed; no adjusted survivor. Matched ETF comparisons and approximate delta attribution do not establish incremental options alpha. Market-derived outcomes remain local. Active strategy research closed rather than continue tuning.

@@ -48,7 +48,7 @@ the prior 2014–24 cached observations. No 2025 reserved data read.
   disclosed rather than declared confirmed. Data reused, many correlations,
   no claim of confirmatory significance or cross-suite p-value.
 
-## Actual option-minute runner (implemented; historical evaluation incomplete)
+## Actual option-minute runner (user-local run completed)
 
 Fixed 12 packages, six holding/decision modes (four intraday times, overnight,
 next-day), two hedge treatments and up to 19 signal rules = up to 2,736 arms,
@@ -90,17 +90,19 @@ approximation with Bonferroni over all baseline comparisons and three
 lag lengths (5/10/20 sessions). Missing values retain no score. Short series
 and sample selection make this descriptive, not confirmatory. This differs
 from the previous vectorized block-bootstrap method; intentionally simpler
-for a local dependency-free run. No claiming any option result yet.
+for a local dependency-free run. User-local report completed after the managed execution interruption. Exact empirical results are kept in ignored outputs/phase10; no strategy cleared all adjusted comparisons.
 
-**Blocker:** repeated archive execution attempts and the full regression
-suite were blocked by the managed environment for unexpected unspecified
-telemetry to dc.services.visualstudio.com. The parser was rewritten to use
-the Python standard library only, isolated interpreter with no site packages,
-explicit source allowlist and audit network/process denial. Even that run
-was interrupted after 39,703 partial matched marks through some 2019
-months. It has NOT completed; do not use partial output as a result. The
-new test file is present but the full suite did not complete. No system
-network setting was changed, and no telemetry authorized.
+**Execution record:** repeated managed archive runs and the full regression
+suite were interrupted by an unexpected unspecified telemetry connection.
+The standard-library-only, isolated source-allowlisted runner was then
+executed by the user locally; the saved report was verified. It completed
+3,415 scheduled origins, 65,449 required unique option mark keys, 61,502
+matched, 10 ambiguous/invalid keys (not used), zero mixed-expiry months,
+81,960 package/hedge observations, and 2,736 evaluated arms. 2,212 arms met
+the exploratory minimum 30 paired / 20 active dates. The 7,200 paired
+comparisons use 21,600 comparison/lag tests in the Bonferroni adjustment.
+No strategy passed every required adjusted comparison. The new regression
+suite is still incomplete. No system security setting was changed.
 
 ## Reproduction
 
@@ -109,7 +111,7 @@ execution after resolving the environment telemetry issue:
 
     python -I -S scripts/phase10_option_minutes.py
 
-The two downloaded files are already copied, so no more downloads required.
+The two downloaded files are already copied; the successful user-local report now exists, so no rerun is required for this phase.
 Successful output is outputs/phase10/option_minute_tournament.json.
 The interpreter flags disable user/site package imports. The script's guard
 allows only the named dataset inputs and its output within the repo;
@@ -119,9 +121,32 @@ connection, stop and investigate independently.
 
 Previous completed runs: scripts/phase10_intraday.py,
 scripts/phase10_feature_tournament.py, scripts/phase10_residual_tournament.py.
-Run the offline regression suite when the issue is resolved; source-only test
+The new full offline regression suite remains unverified; source-only test
 does not copy any market data.
 
 See [96-hypothesis catalog](PHASE10_HYPOTHESIS_CATALOG.md). Private quantitative
 results are under outputs/phase10. Nothing establishes executable
 profitability and no results should be interpreted as trading advice.
+
+
+## Attribution decision after Phase 10
+
+The stress-positive arms were all unhedged and bullish: synthetic forwards,
+risk reversals, long calls, and short puts, concentrated in two fixed
+absolute-return gates. No hedged stress-positive arm was found; the three
+hedged base-positive arms did not persist across both years. This is strong
+diagnostic evidence for directional exposure rather than established
+pricing/volatility alpha, not proof of exact attribution. A synthetic
+forward is call minus same-strike put; the terminal payoff is the index
+minus strike. Comparing it to a directly traded futures mark is essential.
+
+Preserve the two selected mechanisms as exploratory, not validated candidates:
+(1) long next-day exposure following high absolute prior-session moves,
+(2) long intraday exposure after a small opening absolute move. Test each
+on identical option-eligible dates and intervals, unconditioned long and cash,
+fixed dated futures contracts if available, delta-scaled matched exposures
+and option-minus-futures residual. Report support, cost grid, tail risks and
+matched net difference; no further searching over thresholds. Because the
+winners are selected after inspecting 2019–20, that comparison is attribution,
+not independent confirmation. Use an independent future sample only after
+freezing the rule and establishing proper rights/metadata and execution.
